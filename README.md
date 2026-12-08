@@ -99,9 +99,9 @@ Put @ in front of a Flame Altar's or Water Dispenser's name, and it stops counti
 
 - @ before an altar or Water Dispenser name skips the placement limit
 - A new base's first altar gets a region name, like %Frigid Cliffs
-- Names follow the height: peaks and cliffs up high, caverns and gullies down low
 - Altars added later take the base name with @, like @Frigid Cliffs
 - Each base keeps one % altar; a second one loses its %
+- The % altar makes its base a Courier stop: Survivors carry items between bases through Exploration (see Courier Groups under Hauling)
 - Names you give your altars are never changed
 - The Altar Zone Chest sits on the main altar's corner, clear of spawn points
 - It is a small chest (under a third of the normal size) and holds Exploration finds; it can't be picked up or moved
