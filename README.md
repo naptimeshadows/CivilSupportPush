@@ -143,17 +143,15 @@ The world is split into 16 subregions, and every base in one subregion shares on
 ![Civil Support subregions](https://github.com/Naptimeshadows/CivilSupportPush/releases/download/v1.0.2.1.1.8/CivilSupport-Subregions-map.png)
 
 - Ground borders follow the terrain: plateau edges, cliffs, and shores
-- 16 Islands of the Ancients is the floating islands of Cinder's Cradle: above 1,300 m, within 64 m of an island
+- #16, Islands of the Ancients is the floating islands of Cinder's Cradle: above 1,300 m, within 64 m of an island
 - High ground outside the islands stays in the subregion below it
 
 - Connected altars stay together in the subregion their base covers most
 - "Entering Region - Subregion" shows when you cross a border
-- Players near a base are told when a merge moves it to another inventory
+- Players near a base are told when expansion moves it to another regional inventory
 - Splitting or merging bases elects a name from the altars' last names
 - With the Construction Hammer out, subregion borders show in the world as bright blue lines
 - Press K on the map to show or hide the subregion borders: white on the ground, blue around the floating islands
-- "K Subregions" sits in the bottom right corner, above Esc Close
-- Each subregion's crafting inventory holds up to 1,024 kinds of item
 
 ### (Server) Hauling System
 
