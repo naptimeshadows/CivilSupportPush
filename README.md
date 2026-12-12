@@ -81,7 +81,7 @@ The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal 
 
 **(Server) Sparkworks Filters:** The "Player" filter no longer catches Survivors. New "Survivor" and "Human" filters cover Survivors only, or Players and Survivors together.
 
-**(Client) Clock and Aim Distance:** A clock under your status icons shows the time of day. Below it, a line shows how far away and how high your aim point is, and an Aim Coordinates line shows where it is in the world. Each can be turned off on the Esc menu.
+**(Client) Clock and Aim Distance:** A clock under your status icons shows the time of day. Below it, a line shows how far away and how high your aim point is. Each can be turned off on the Esc menu.
 
 **(Client) Sign Text:** Choose how far away sign text can be read (3 to 100 m) and how large it gets, on the Esc menu.
 
@@ -124,12 +124,18 @@ The world is split into 16 subregions, and every base in one subregion shares on
 
 **How to use:** nothing to set up. Press K with the map open to see the borders, or take out the Construction Hammer to see them in the world.
 
+![Civil Support subregions](https://github.com/Naptimeshadows/CivilSupportPush/releases/download/v1.0.2.1.1.8/CivilSupport-Subregions-map.png)
+
+- Ground borders follow the terrain: plateau edges, cliffs, and shores
+- 16 Islands of the Ancients is the floating islands of Cinder's Cradle: above 1,300 m, within 64 m of an island
+- High ground outside the islands stays in the subregion below it
+
 - Connected altars stay together in the subregion their base covers most
 - "Entering Region - Subregion" shows when you cross a border
 - Players near a base are told when a merge moves it to another inventory
 - Splitting or merging bases elects a name from the altars' last names
 - With the Construction Hammer out, subregion borders show in the world as bright blue lines
-- Press K on the map to show or hide the subregion borders
+- Press K on the map to show or hide the subregion borders: white on the ground, blue around the floating islands
 - "K Subregions" sits in the bottom right corner, above Esc Close
 - Each subregion's crafting inventory holds up to 1,024 kinds of item
 
