@@ -110,13 +110,31 @@ Put @ in front of a Flame Altar's or Water Dispenser's name, and it stops counti
 - Altars added later take the base name with @, like @Frigid Cliffs
 - Each base keeps one % altar; a second one loses its %
 - The % altar makes its base a Courier stop: Survivors carry items between bases through Exploration (see Courier Groups under Hauling)
-- Names you give your altars are never changed
+- Names you give your altars are never changed; only the % or @ in front may change
 - The Altar Zone Chest sits on the main altar's corner, clear of spawn points
 - It is a small chest (under a third of the normal size) and holds Exploration finds; it can't be picked up or moved
 - A new base's chest starts with a free Notice Board
 - Relay Exploration Loot sends those finds on into your Relay chests
 - Your altar limit is 10 higher at every Flame level
 - Up to 64 altars in a world by default (the server's Max Altars setting, 16 to 255); the game's own limit of 16 bases no longer breaks crafting
+
+#### How base and altar names work
+
+A base is every altar whose areas touch. Its name is the text after the % on its main altar.
+
+- **% Name** is the base's main altar. Its name is the base's name, and it shows green once the server lists it
+- **@ Name** is every other altar of the base. The % and @ are hidden in the game's labels, except while you rename
+- **New base:** the first altar is named for its region, like %Frigid Cliffs. If you rename it, the base takes your name
+- **New altar in a base:** it is named @ plus the base's name
+- **Renaming an altar yourself:** your text is kept. Start it with % to make it the base's name (only when the base has none), or with @ to keep it out of the placement limit
+- **Alt + F5 (set the main altar):** the Altar Zone Chest moves to that altar and the % moves with it
+   - All altars share the base's name: only the marks swap. The chosen altar becomes %Name, the old main altar @Name
+   - The chosen altar has a name a player gave it: it keeps that name and gains the %, and that name is now the base's name. The old main altar keeps its own text and changes to @
+   - A base with no name yet: the chosen altar's own name becomes the base's name
+- **Who set a name:** the mod remembers, for every altar, whether its name came from a player or from the mod. A name that came from neither is treated as an error and takes the base's name at the next base update (an altar added, or Alt + F5)
+- **Bases joining:** the larger base keeps its name and its chest; the smaller base's items move over
+- **A base splitting:** the larger piece keeps the name; the other piece gets a new main altar and a new name
+- **Last altar removed:** the base ends. Its chest's items go to the Abandoned Zone Chests list, which a Courier 1 chest can collect
 
 ### (Client + Server) Subregions
 
