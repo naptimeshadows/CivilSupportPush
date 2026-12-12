@@ -2,7 +2,9 @@
 
 Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`) works for the game and the server.
 
-(Client) runs on your own game. (Server) runs wherever the world is hosted: your game in singleplayer, or the dedicated server.
+(Client) runs on your own game. (Server) runs wherever the world is hosted: your game in singleplayer, or the dedicated server. A feature marked (Client + Server) needs the mod on both sides when you play on a dedicated server.
+
+**Contents:** [Install](#install) · [Controls](#controls) · [Small Features](#small-features) · [Big Features](#big-features) · [Settings](#settings) · [Files the mod keeps](#files-the-mod-keeps) · [Help](#help)
 
 ## Install
 
@@ -10,7 +12,7 @@ Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`
 1. Close Enshrouded.
 2. In Steam, right-click Enshrouded, then Manage, then Browse local files.
 3. Copy `POWRPROF.dll` into that folder, next to `enshrouded.exe`.
-4. Start the game. The Civil Support lines show at the bottom left once you are in a world.
+4. Start the game. Civil Support shows which version your game and the server run when you enter a world.
 
 **A dedicated server** (your own, or a host such as GPortal)
 1. Stop the server and back up the world.
@@ -20,6 +22,8 @@ Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`
 **Updates:** after the first install, both update themselves (see Auto Update below).
 
 **Uninstall:** delete `POWRPROF.dll` from the folder. Civil Support can't run beside another mod that also uses a `POWRPROF.dll`.
+
+**Playing on a server without Civil Support:** the (Client) features still work there. The (Server) features need the mod on the server.
 
 ## Controls
 
@@ -48,15 +52,17 @@ These are the default keys. Change any of them on the Esc menu's **Set Key Binds
 | Hammer projection up / down | - / = | View + Up / View + Down |
 | Survivor Chest Filtering | F6 (Attune panel open) | View + X |
 | Lock / unlock a backpack slot | Alt + left click | RT + X |
-| Make an altar the main altar | Alt + F5 (in the altar's menu) | - |
-| Subregion borders on the map | K (map open) | - |
+| Make an altar the main altar, or claim an abandoned base | Alt + F5 (in the altar's menu) | - |
+| Subregion borders on the map | K (map open) | D-pad Down |
 | Pick up a chest with its items | hold E | hold Y |
+| Show the versions again | Alt + F9 | - |
+| Write the water around you to the log (for bug reports) | Alt + F8 | - |
 
-The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal looks, sign text, hauling colors, Auto Update, Bug Report and the server settings.
+The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal opacity, sign text, colors, Auto Update, Bug Report and the server settings.
 
 ## Small Features
 
-**(Server) Chest Mover:** Hold E on a chest that still has items in it to pick it up. Set it down anywhere, and everything inside comes along.
+**(Server) Chest Mover:** Hold E on a chest that still has items in it to pick it up. Set it down anywhere, and everything inside comes along. In a base with Base Permissions, moving a chest needs both the Chests and Build checks.
 
 **(Client) Slot Lock:** Alt + left click (Right Trigger + X on a controller) locks a backpack slot, marked with a red frame. Locked items stay put, and the mod never touches them. Works on any server, even one without Civil Support.
 - Sort, Shift + click, Ctrl + click, and Take All only use unlocked slots
@@ -75,11 +81,13 @@ The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal 
 
 **(Server) Sparkworks Filters:** The "Player" filter no longer catches Survivors. New "Survivor" and "Human" filters cover Survivors only, or Players and Survivors together.
 
-**(Client) Clock and Aim Distance:** A clock under your status icons shows the time of day. Below it, a line shows how far away and how high your aim point is. Each can be turned off on the Esc menu.
+**(Client) Clock and Aim Distance:** A clock under your status icons shows the time of day. Below it, a line shows how far away and how high your aim point is, and an Aim Coordinates line shows where it is in the world. Each can be turned off on the Esc menu.
 
-**(Client) Sign Text:** Choose how far away sign text can be read and how large it gets, on the Esc menu.
+**(Client) Sign Text:** Choose how far away sign text can be read (3 to 100 m) and how large it gets, on the Esc menu.
 
-**(Client) Auto Update:** Join a server running a newer Civil Support, and your game downloads that version on its own. Every update is signed by the mod's maker and checked before it's used. The new version runs the next time you start the game. Turn it off with the Auto Update row on the Esc menu.
+**(Client + Server) Alerts:** Civil Support's messages scroll in up to four rows at the bottom left. Your own alerts (errors, refused actions) and world alerts (explorations, schedules) each have a color you can change on the Esc menu. "Entering" alerts name the base, region and subregion as you cross a line.
+
+**(Client) Auto Update:** Join a server running a newer Civil Support, and your game downloads that version on its own. Your game also checks for a newer release when it starts and every hour. Every update is signed by the mod's maker and checked before it's used. The new version runs the next time you start the game. Turn it off with the Auto Update row on the Esc menu.
 
 **(Server) Auto Update:** A dedicated server checks for a newer Civil Support release a minute after it starts and then every 10 minutes. It downloads the release, checks its signature, and runs it from the next restart, so one restart is all an update takes. Turn it off with AutoUpdate=0 under [Server] in CivilSupport.ini.
 
@@ -107,20 +115,23 @@ Put @ in front of a Flame Altar's or Water Dispenser's name, and it stops counti
 - It is a small chest (under a third of the normal size) and holds Exploration finds; it can't be picked up or moved
 - A new base's chest starts with a free Notice Board
 - Relay Exploration Loot sends those finds on into your Relay chests
-- Up to 64 altars in a world; the game's own limit of 16 bases no longer breaks crafting
+- Your altar limit is 10 higher at every Flame level
+- Up to 64 altars in a world by default (the server's Max Altars setting, 16 to 255); the game's own limit of 16 bases no longer breaks crafting
 
 ### (Client + Server) Subregions
 
 The world is split into 16 subregions, and every base in one subregion shares one crafting inventory. Build as many bases as you like without breaking crafting menus.
 
-**How to use:** nothing to set up. Press K with the map open to see the borders.
+**How to use:** nothing to set up. Press K with the map open to see the borders, or take out the Construction Hammer to see them in the world.
 
 - Connected altars stay together in the subregion their base covers most
 - "Entering Region - Subregion" shows when you cross a border
 - Players near a base are told when a merge moves it to another inventory
 - Splitting or merging bases elects a name from the altars' last names
+- With the Construction Hammer out, subregion borders show in the world as bright blue lines
 - Press K on the map to show or hide the subregion borders
 - "K Subregions" sits in the bottom right corner, above Esc Close
+- Each subregion's crafting inventory holds up to 1,024 kinds of item
 
 ### (Server) Hauling System
 
@@ -136,7 +147,10 @@ Survivors carry finished goods from their workstations into your chests on their
    - Add = before the group for item exclusivity
    - Add $ before the group to Salvage items automatically
    - Add ^ before the group to Delete items automatically
-   - Use / and & as logical control for OR and AND
+   - Add # before the group to keep those items out: "Equipment / #Helmets" takes all equipment except helmets
+   - Use / and & as logical control for OR and AND, with a space on either side
+   - A modifier touches its group: "#Helmets", not "# Helmets"
+   - Groups only steer automatic moving; you can still put anything in a chest by hand
 2. Relay Groups can transfer items between chests, either through Villager roaming or automatically
    - Numbers 1-10 only send items to a Relay chest with a bigger number
    - Relay 10 only sends items out to filtered non-relay chests
@@ -147,17 +161,58 @@ Survivors carry finished goods from their workstations into your chests on their
 4. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
 5. A red ! over a Survivor's head shows when they start hauling
 
+**When Survivors haul:** a machine that finishes a recipe, a crop that ripens, an animal with new produce, and a Relay chest that gets new items each call the matching Survivors within 50 m. Everyone also makes a round at dawn and dusk.
+
+**Examples of chest names**
+
+| Name | What goes in |
+|---|---|
+| Ore | anything tagged Ore |
+| Food / Seeds | food or seeds |
+| *Weapons | weapons, and nothing else is ever hauled here |
+| Equipment / #Helmets | all equipment except helmets |
+| Weapons / $Uncommon | weapons; uncommon ones are salvaged |
+| Relay 1 | a drop-off chest: its items move on to a higher Relay chest |
+| Courier h3 | cargo for courier run 3 that Survivors may also fill by hauling |
+
 ### (Server) Automatic Harvesting
 
 Farmers and Hunters keep your fields and pens running without you. They gather what's ready on their rounds, put it away in your chests, and set things up for the next harvest when you leave them the supplies.
 
-**How to use:** place Farmers and Hunters near their fields and pens. Name a chest "Seedlings" for replanting and "Feed" for animal food.
+**How to use:** place Farmers and Hunters near their fields and pens. Keep seedlings for your crops and trees in any chest inside the Farmer's range, and name a chest "Feed" for animal food.
 
 - Farmers collect ripe crops and fell fully grown trees you planted
-- A "Seedlings" chest lets Farmers replant from seeds and saplings
+- Farmers keep a plant by using up its seedling or sapling from any chest in range: the harvest goes to your chests, the plant stays, one seedling is used
+- With no matching seedling in range, the crop is harvested the normal way and the plant is gone
+- A plant kept this way is left alone until the next dawn
 - Hunters collect what their animals produce
 - A "Feed" chest lets Hunters refill feeders and pet bowls
 - Survivors work 7:00 to 22:00 and sleep 23:00 to 6:00
+- Every harvest and seedling use is written to `CivilSupport-Farm.log` on the server
+
+### (Server) Base Permissions
+
+On a dedicated server, every base has its own Access list. The base's founder decides, player by player, who may open chests, use stations, build, expand the base, or change the list itself. Permissions can grant as well as take away, so a guest can be trusted in one base without being trusted everywhere.
+
+**How to use:** open the Work Menu at the base's Notice Board and go to the Access page. Add a player, then tick what they may do.
+
+- Five checks per player: Chests, Stations, Build, Expand, and Set permissions
+- Whoever places a base's first altar is its founder
+- Abandon Base gives up the founder's seat and keeps everything else in the base
+- Alt + F5 at a base with no founder claims it
+- Only the founder sets the base's main altar
+- Chests are storage chests and rewards trunks; stations are crafting machines, Survivor crafting menus, crops, and tame animals
+- Signs, doors, Water Dispensers, and showcases follow the Build check
+- Notice Boards are open to everyone
+- Moving a chest with Chest Mover needs both Chests and Build
+- Anyone can look through a base's Work Menu; using it follows the checks
+- Work order tiles and machine schedules need Stations
+- Starting or calling back an Exploration or courier run needs Build
+- The Altar Zone Chest needs Chests
+- Crafting menus only count the chests you are allowed to use
+- A repeating schedule or trip keeps running on the permission of the player who set it
+- Teams group players under a base's name and decide who may summon its Survivors
+- The Team page's name field lists the teams you are already in, so a typo can't lock your team out
 
 ### (Client + Server) Work Menu
 
@@ -168,11 +223,12 @@ Open the Work Menu at a Notice Board to run your whole settlement from one place
 - Work orders open any crafting menu straight from the board
 - Profession pages list Survivors and every machine in range
 - Machine schedules press +1 or +10 at the hours you pick
-- Exploration sends Survivors to named places in unlocked regions
+- Exploration sends Survivors to named places in regions whose Ancient Spire your world has unlocked
 - Finds come back to your base's altar zone chest
 - Explorations and courier runs can repeat daily
 - Status tiles show who's out, where, and for how long
 - Today's Schedule lists every planned hour on the board's clock
+- When a scheduled hour starts something, every player gets one alert line for it
 - The Summoning Staff highlights the stations and chests a Survivor serves
 
 ### (Client + Server) Improved Construction Hammer
@@ -182,14 +238,14 @@ The building hammer can place blocks you walk through or see through, and swap b
 **How to use:** open the hammer's building panel with Tab, then press F6 for trim, Shift + F6 for the block style and Shift + F5 for Ghost. Hold Shift and left click to Fill, or right click to Replace. Turn on Refined Hammer Control on the Esc menu, then move the projection with ' ; [ ] - = or Q + the mouse wheel.
 
 - Trim toggle turns block trim on or off
-- Block style toggle switches between Solid, Ghost, Ethereal, and Blank blocks
+- Block style toggle switches between Solid, Ethereal, and Blank blocks; Ghost is a separate switch that works with any of them
 - Blank blocks are invisible and passable, so you can place trim on its own
 - Ghost blocks keep their look but you pass through them like air, and the hammer still aims at and removes them
 - Fill packs the brush and returns replaced blocks to you
 - Replace swaps only existing blocks, paid from inventory and magic chests
 - Placement controls move the projection near, far, left, right, up, and down
-- Ethereal blocks come in three styles: Flat, Half, and Full
-- Ethereal opacity and brightness are set on the Esc menu
+- Ethereal blocks are the game's own blocks, drawn see-through
+- Ethereal opacity is set on the Esc menu
 - Water keeps its barrier look through Ethereal blocks
 - Fly Mode height can follow the camera or stay where you set it (Esc menu)
 
@@ -204,3 +260,59 @@ Water Dousing shows how water flows around you, with arrows for direction and sp
 - Show flow as loose arrows or as a plane
 - Track still water to find buried pools
 - Change the scan's radius and height
+
+## Settings
+
+Almost everything is set on the Esc menu. The same values are kept in `CivilSupport.ini` beside the mod file, in two sections. Missing values are written with their defaults, so the file always shows them all.
+
+**[Client]: your own game**
+
+| Setting | Values | Default |
+|---|---|---|
+| White Dot Reticle | 1 shown / 0 hidden | 1 |
+| Clock | 1 / 0 | 1 |
+| Aim Distance | 1 / 0 | 1 |
+| NPC Alert Icon (the red ! over a hauling Survivor) | 1 / 0 | 1 |
+| Ethereal Block Opacity | 5 to 100 (%) | 80 |
+| Auto Update | 1 / 0 | 1 |
+| Sign Text Range | 3 to 100 (m) | 9 |
+| Sign Text Max Size | 12 to 120 | 36 |
+| Error Alerts Colour | #RRGGBB | #FF752A |
+| World Alerts Colour | #RRGGBB | #FFD670 |
+| Hauling Colour, one per top group | #RRGGBB | a color per group |
+
+**[Server]: where the world runs** (your game in singleplayer or hosting; the dedicated server's own file otherwise)
+
+| Setting | What it does | Default |
+|---|---|---|
+| VillagersAllProfessions | 0: villagers (citizens, Bards, Trader, Barber) haul Relay chests only. 1: they also unload every machine, crop, tree and animal | 0 |
+| RelayPings | 1: a Relay chest that gets new items calls the villagers within 50 m | 1 |
+| RelayFae | 1: "relay faeries" move each Relay chest's items on by themselves, with no villager needed | 0 |
+| RelayExplorationLoot | 1: each base's Altar Zone Chest works as a Relay chest, so Exploration finds flow into the Relay network | 0 |
+| RelayHaulRange | How far (10 to 200 m) the relay faeries carry items to the next chest | 50 |
+| CourierSpeed | Meters a courier covers in 15 seconds (10 to 2500) | 100 |
+| MaxAltars | How many Flame Altars a world may have in all (16 to 255) | 64 |
+| AutoUpdate | Dedicated server only. 1: newer signed releases are downloaded and run from the next restart | 1 |
+
+## Files the mod keeps
+
+All of these sit beside `POWRPROF.dll` unless noted.
+
+| File | What it is |
+|---|---|
+| `CivilSupport.ini` | your settings (above) |
+| `CivilSupport-data.ini` | what the mod saves for itself; no need to open it |
+| `CivilSupport-HaulingLabels.txt` | every hauling group and tag; the server's copy decides where Survivors haul |
+| `CivilSupport-ExplorationLoot.txt` | what explorers can bring back; the server's copy counts |
+| `CivilSupport-ItemTags.txt` | every item with its tags, written for reference |
+| `CivilSupport.log`, `CivilSupport.prev.log` | this run's and the last run's log; a Bug Report sends these |
+| `CivilSupport-Farm.log` | (server) every harvest and seedling use |
+| `CivilSupport-StationKinds.txt` | (server) every kind of object with an inventory and whether it counts as a station |
+| beside each world's save | build marks (Ghost / Ethereal / Blank blocks), the hauling roster, Access lists, and altar zones |
+
+## Help
+
+- **Something looks wrong:** press Bug Report on the Esc menu and say what you did and what you saw.
+- **A feature does nothing on a server:** check that the server runs Civil Support. Both versions show when you join, and Alt + F9 shows them again.
+- **After a game update:** the mod may need a new release before it works again. Auto Update picks it up once it is published.
+- **Hauling goes to the wrong chest:** look the item up in `CivilSupport-HaulingLabels.txt` and compare its groups with your chest names.
