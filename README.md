@@ -62,7 +62,7 @@ The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal 
 
 ## Small Features
 
-**(Server) Chest Mover:** Hold E on a chest that still has items in it to pick it up. Set it down anywhere, and everything inside comes along. In a base with Base Permissions, moving a chest needs both the Chests and Build checks.
+**(Server) Chest Mover:** Hold E on a chest that still has items in it to pick it up, as long as you have an empty hand. Set it down anywhere, and everything inside comes along. In a base with Base Permissions, moving a chest needs both the Chests and Build checks.
 
 **(Client) Slot Lock:** Alt + left click (Right Trigger + X on a controller) locks a backpack slot, marked with a red frame. Locked items stay put, and the mod never touches them. Works on any server, even one without Civil Support.
 - Sort, Shift + click, Ctrl + click, and Take All only use unlocked slots
