@@ -2,6 +2,8 @@
 
 Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`) works for the game and the server.
 
+**Pictures and videos:** [Civil Support on Nexus Mods](https://www.nexusmods.com/enshrouded/mods/519)
+
 (Client) runs on your own game. (Server) runs wherever the world is hosted: your game in singleplayer, or the dedicated server. A feature marked (Client + Server) needs the mod on both sides when you play on a dedicated server.
 
 **Contents:** [Install](#install) · [Controls](#controls) · [Small Features](#small-features) · [Big Features](#big-features) · [Settings](#settings) · [Files the mod keeps](#files-the-mod-keeps) · [Help](#help)
@@ -91,7 +93,9 @@ The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal 
 
 **(Server) Auto Update:** A dedicated server checks for a newer Civil Support release a minute after it starts and then every 10 minutes. It downloads the release, checks its signature, and runs it from the next restart, so one restart is all an update takes. Turn it off with AutoUpdate=0 under [Server] in CivilSupport.ini.
 
-**(Client) Bug Report:** Something went wrong? Press Bug Report in the Esc menu, describe what happened, and press Send. Your note, your Civil Support logs and your Civil Support settings go privately to the mod's maker. Nothing is sent unless you press Send, and the logs hold no account or computer names.
+**(Client) Bug Report:** Something went wrong? Press Bug Report in the Esc menu, describe what happened, and press Send. Your note, your Civil Support logs and your Civil Support settings go privately to the mod's maker. Nothing is sent unless you press Send, and the logs hold no account or computer names. When the maker answers your report, the reply shows in a Replies box on the same page, and an alert tells you a new one arrived until you have opened the page.
+
+**(Client) Item Tags:** The Item Tags page on the Esc menu lists every word a hauling chest name understands, by weight and in its color, so you can see what will work before you name a chest. Its Custom Tags button opens the page where you make your own groups (see Hauling System).
 
 **(Client + Server) No Surprise Teleports:** The game's safety teleport, which sent you back to your altar when it wrongly thought you were stuck, is turned off. If you ever really get stuck in terrain, respawn or teleport from the map.
 
@@ -108,6 +112,7 @@ Put @ in front of a Flame Altar's or Water Dispenser's name, and it stops counti
 - @ before an altar or Water Dispenser name skips the placement limit
 - The Altar Zone Chest sits on the main altar's corner, clear of spawn points
 - It is a small chest (under a third of the normal size) and holds Exploration finds; it can't be picked up or moved
+- It only gives items: a drag or Shift + click into it leaves the item with you
 - A new base's chest starts with a free Notice Board
 - Relay Exploration Loot sends those finds on into your Relay chests
 - Your altar limit is 10 higher at every Flame level
@@ -169,7 +174,11 @@ Survivors carry finished goods from their workstations into your chests on their
    - Add ^ before the group to Delete items automatically
    - Add # before the group to keep those items out: "Equipment / #Helmets" takes all equipment except helmets
    - Use / and & as logical control for OR and AND, with a space on either side
+   - Put ( ) around alternatives to link each of them: "$Common & ( Weapon / Helmet )" works the same as "$Common & Weapon / $Common & Helmet"; one level of brackets only, and no modifier on a bracket itself
    - A modifier touches its group: "#Helmets", not "# Helmets"
+   - Spacing is fixed for you: rename a chest "Crop/Plant" or "&^ Helmets" and the server changes it to "Crop / Plant" or "& ^Helmets"; only spaces are added or removed
+   - A name with a separator or modifier that still isn't a hauling name gets you an alert that says why (an unclosed bracket, a word that is no tag, and so on)
+   - A word that is no tag is ignored and shows white, so your own words can sit in a name: "Naptime / Trophies" still takes trophies
    - Groups only steer automatic moving; you can still put anything in a chest by hand
 2. Relay Groups can transfer items between chests, either through Villager roaming or automatically
    - Numbers 1-10 only send items to a Relay chest with a bigger number
@@ -178,8 +187,17 @@ Survivors carry finished goods from their workstations into your chests on their
    - Numbers 1-20 give lots of space for transportation networks
    - Courier chests block automatic item moving unless you add h before the number
    - Add % before your altar name and that base becomes an Exploration region
-4. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
-5. A red ! over a Survivor's head shows when they start hauling
+4. Custom Tags are groups you make yourself, on Esc > Item Tags > Custom Tags
+   - Press New, type a name, and press Set; then type a tag or an item's name and press Add
+   - A list of matches shows as you type, each marked as a tag with its weight, an item name, or a rarity; click one to add it
+   - A chest named with a custom tag takes everything inside that tag, and custom tags sort before every other group, item names included
+   - Click a row to open it: Set renames the tag and keeps what is inside, a click on an entry removes it, Delete (two clicks) removes the tag
+   - The whole server shares one list, every player sees it, and anyone can change it
+   - Names and entries can't hold modifiers or separators, a name can't be an existing tag or item name, and Relay, Courier, and other custom tags can't go inside one
+   - Custom tags have their own color on the Esc menu
+   - Typing needs a keyboard; a controller can read the page
+5. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
+6. A red ! over a Survivor's head shows when they start hauling
 
 **When Survivors haul:** a machine that finishes a recipe, a crop that ripens, an animal with new produce, and a Relay chest that gets new items each call the matching Survivors within 50 m. Everyone also makes a round at dawn and dusk.
 
@@ -192,6 +210,9 @@ Survivors carry finished goods from their workstations into your chests on their
 | *Weapons | weapons, and nothing else is ever hauled here |
 | Equipment / #Helmets | all equipment except helmets |
 | Weapons / $Uncommon | weapons; uncommon ones are salvaged |
+| $Common & ( Weapon / Helmet ) | common weapons and common helmets, salvaged |
+| Naptime / Trophies | trophies; "Naptime" is just your own word |
+| Bad Guy Loot | whatever you put inside your custom tag "Bad Guy Loot" |
 | Relay 1 | a drop-off chest: its items move on to a higher Relay chest |
 | Courier h3 | cargo for courier run 3 that Survivors may also fill by hauling |
 
@@ -231,6 +252,12 @@ On a dedicated server, every base has its own Access list. The base's founder de
 - The Altar Zone Chest needs Chests
 - Crafting menus only count the chests you are allowed to use
 - A repeating schedule or trip keeps running on the permission of the player who set it
+- PVP is one more check per row, for arenas and team matches: inside that base, two players who both have a PVP check can hurt each other, and can't heal each other
+- Players whose PVP comes from the same team can't hurt each other; spells, totems, and summons follow their owner's side
+- The "Everyone else" row has a PVP check too, for players who are on no row of the list
+- Players with a PVP check deal no damage to the base's objects or farm animals, so arenas stay intact; Survivors and pets are never hurt
+- Hidden Base, at the bottom right of the Access page, takes the base's Flame Altars off the map for everyone who is not on its Access list; it does not block respawning
+- The server knows who asked for a change from that player's own connection, never from where they stand
 - Teams group players under a base's name and decide who may summon its Survivors
 - The Team page's name field lists the teams you are already in, so a typo can't lock your team out
 
@@ -300,6 +327,7 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | Error Alerts Colour | #RRGGBB | #FF752A |
 | World Alerts Colour | #RRGGBB | #FFD670 |
 | Hauling Colour, one per top group | #RRGGBB | a color per group |
+| Hauling Colour for Custom Tags | #RRGGBB | #C8F0FF |
 
 **[Server]: where the world runs** (your game in singleplayer or hosting; the dedicated server's own file otherwise)
 
@@ -323,6 +351,7 @@ All of these sit beside `POWRPROF.dll` unless noted.
 | `CivilSupport.ini` | your settings (above) |
 | `CivilSupport-data.ini` | what the mod saves for itself; no need to open it |
 | `CivilSupport-HaulingLabels.txt` | every hauling group and tag; the server's copy decides where Survivors haul |
+| `CivilSupport-CustomTags.txt` | (server) the custom hauling tags players made in game, one per line |
 | `CivilSupport-ExplorationLoot.txt` | what explorers can bring back; the server's copy counts |
 | `CivilSupport-ItemTags.txt` | every item with its tags, written for reference |
 | `CivilSupport.log`, `CivilSupport.prev.log` | this run's and the last run's log; a Bug Report sends these |
@@ -336,3 +365,4 @@ All of these sit beside `POWRPROF.dll` unless noted.
 - **A feature does nothing on a server:** check that the server runs Civil Support. Both versions show when you join, and Alt + F9 shows them again.
 - **After a game update:** the mod may need a new release before it works again. Auto Update picks it up once it is published.
 - **Hauling goes to the wrong chest:** look the item up in `CivilSupport-HaulingLabels.txt` and compare its groups with your chest names.
+- **A chest name shows no color:** it isn't a hauling name. Check the words on the Esc menu's Item Tags page; a word shown white inside a colored name is being ignored.
