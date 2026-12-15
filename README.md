@@ -95,6 +95,8 @@ The Esc menu also holds the switches for the clock, aim line, reticle, Ethereal 
 
 **(Client) Bug Report:** Something went wrong? Press Bug Report in the Esc menu, describe what happened, and press Send. Your note, your Civil Support logs and your Civil Support settings go privately to the mod's maker. Nothing is sent unless you press Send, and the logs hold no account or computer names. When the maker answers your report, the reply shows in a Replies box on the same page, and an alert tells you a new one arrived until you have opened the page.
 
+**(Client) Start-up Failure Report:** If Civil Support starts in your game but its menus never get ready, the game sends a report by itself, so the cause can be found even when the Bug Report button never shows. It sends the same things as a Bug Report (`CivilSupport-load.log`, the Civil Support logs and settings, which hold account numbers, the world's ID and base names), privately to the mod's maker, with Windows user names in folder paths removed. At most one report per mod version. Nothing is sent once the menus are ready in a world; nobody has to open the Esc menu for that. Turn it off with `Start-up Failure Report=0` under `[Client]` in `CivilSupport.ini`.
+
 **(Client) Item Tags:** The Item Tags page on the Esc menu lists every word a hauling chest name understands, by weight and in its color, so you can see what will work before you name a chest. Its Custom Tags button opens the page where you make your own groups (see Hauling System).
 
 **(Client + Server) No Surprise Teleports:** The game's safety teleport, which sent you back to your altar when it wrongly thought you were stuck, is turned off. If you ever really get stuck in terrain, respawn or teleport from the map.
@@ -324,6 +326,7 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | NPC Alert Icon (the red ! over a hauling Survivor) | 1 / 0 | 1 |
 | Ethereal Block Opacity | 5 to 100 (%) | 80 |
 | Auto Update | 1 / 0 | 1 |
+| Start-up Failure Report (file only, not on the Esc menu) | 1 / 0 | 1 |
 | Sign Text Range | 3 to 100 (m) | 9 |
 | Sign Text Max Size | 12 to 120 | 36 |
 | Error Alerts Colour | #RRGGBB | #FF752A |
@@ -366,7 +369,7 @@ All of these sit beside `POWRPROF.dll` unless noted.
 
 - **Nothing from the mod shows at all (no menu entries, no version line):** look for `CivilSupport-load.log` next to `POWRPROF.dll`, or in `%LOCALAPPDATA%\CivilSupport\` when the game folder can't be written to.
    - No such file anywhere: the game never ran the mod. Check that the file is named exactly `POWRPROF.dll` (not `POWRPROF (1).dll`), that it sits beside `enshrouded.exe`, and that your antivirus did not remove or block it. On Linux or Steam Deck (Proton), try the Steam launch option `WINEDLLOVERRIDES="powrprof=n,b" %command%`.
-   - The file is there: post it (and `CivilSupport.log` if it exists) where you got the mod. Its last lines show how far loading got. Other overlays or injectors can keep the mod's menus from showing; try once with them off.
+   - The file is there: post it (and `CivilSupport.log` if it exists) where you got the mod. Its last lines show how far loading got. Unless you turned Start-up Failure Report off, the game also tries to send it by itself. Other overlays or injectors can keep the mod's menus from showing; try once with them off.
 - **Something looks wrong:** press Bug Report on the Esc menu and say what you did and what you saw.
 - **A feature does nothing on a server:** check that the server runs Civil Support. Both versions show when you join, and Alt + F9 shows them again.
 - **After a game update:** the mod may need a new release before it works again. Auto Update picks it up once it is published.
