@@ -137,6 +137,7 @@ Put @ in front of a Flame Altar's or Water Dispenser's name, and it stops counti
    - In a base with no name yet, the chosen altar's own name becomes the base's name
    - Bases joining: the larger base keeps its name and its chest; the smaller base's items move over
    - A base splitting: the larger piece keeps the name; the other piece gets a new main altar and a new name
+   - Main altar removed: another altar of the base becomes the main altar and gets the Altar Zone Chest right away
    - Last altar removed: the base ends, and its chest's items go to the Abandoned Zone Chests list, which a Courier 1 chest can collect
 
 ### (Client + Server) Subregions
@@ -152,7 +153,7 @@ The world is split into 16 subregions, and every base in one subregion shares on
 - High ground outside the islands stays in the subregion below it
 
 - Connected altars stay together in the subregion their base covers most
-- "Entering Region - Subregion" shows when you cross a border
+- "Entering Region - Subregion" shows when you cross a border, and "Entering" with the base's name (up to 47 characters) when you walk into a base
 - Players near a base are told when expansion moves it to another regional inventory
 - Splitting or merging bases elects a name from the altars' last names
 - With the Construction Hammer out, subregion borders show in the world as bright blue lines
@@ -289,8 +290,9 @@ The building hammer can place blocks you walk through or see through, and swap b
 - Blank blocks are invisible and passable, so you can place trim on its own
 - Ghost blocks keep their look but you pass through them like air, and the hammer still aims at and removes them
 - Fill packs the brush and returns replaced blocks to you
-- Replace swaps only existing blocks, paid from inventory and magic chests
+- Replace swaps only existing blocks; the new blocks are paid for the same way as Fill, and the old blocks come back to you
 - Placement controls move the projection near, far, left, right, up, and down
+- Shapes that snap to a surface stay on that surface however close you stand; a free-floating projection stays clear of the camera (1 m in Fly Mode)
 - Ethereal blocks are the game's own blocks, drawn see-through
 - Ethereal opacity is set on the Esc menu
 - Water keeps its barrier look through Ethereal blocks
