@@ -356,6 +356,7 @@ All of these sit beside `POWRPROF.dll` unless noted.
 | `CivilSupport-CustomTags.txt` | (server) the custom hauling tags players made in game, one per line |
 | `CivilSupport-ExplorationLoot.txt` | what explorers can bring back; the server's copy counts |
 | `CivilSupport-ItemTags.txt` | every item with its tags, written for reference |
+| `CivilSupport-load.log` | how the mod started, step by step, kept even when loading fails; in `%LOCALAPPDATA%\CivilSupport\` when the game folder can't be written to |
 | `CivilSupport.log`, `CivilSupport.prev.log` | this run's and the last run's log; a Bug Report sends these |
 | `CivilSupport-Farm.log` | (server) every harvest and seedling use |
 | `CivilSupport-StationKinds.txt` | (server) every kind of object with an inventory and whether it counts as a station |
@@ -363,6 +364,9 @@ All of these sit beside `POWRPROF.dll` unless noted.
 
 ## Help
 
+- **Nothing from the mod shows at all (no menu entries, no version line):** look for `CivilSupport-load.log` next to `POWRPROF.dll`, or in `%LOCALAPPDATA%\CivilSupport\` when the game folder can't be written to.
+   - No such file anywhere: the game never ran the mod. Check that the file is named exactly `POWRPROF.dll` (not `POWRPROF (1).dll`), that it sits beside `enshrouded.exe`, and that your antivirus did not remove or block it. On Linux or Steam Deck (Proton), try the Steam launch option `WINEDLLOVERRIDES="powrprof=n,b" %command%`.
+   - The file is there: post it (and `CivilSupport.log` if it exists) where you got the mod. Its last lines show how far loading got. Other overlays or injectors can keep the mod's menus from showing; try once with them off.
 - **Something looks wrong:** press Bug Report on the Esc menu and say what you did and what you saw.
 - **A feature does nothing on a server:** check that the server runs Civil Support. Both versions show when you join, and Alt + F9 shows them again.
 - **After a game update:** the mod may need a new release before it works again. Auto Update picks it up once it is published.
