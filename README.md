@@ -72,7 +72,6 @@ Lock backpack slots so their items stay with you.
 - **How:** Alt + left click a backpack slot (RT + X on a controller). A red frame marks it. Do it again to unlock.
 - **What a lock stops**
    - Sort, Shift + click, Ctrl + click and Take All leave locked slots alone
-   - Holding the deposit key in a chest deposits everything except your locked items (in singleplayer and on servers with Civil Support)
    - Loot, block refunds and furniture you pick up never land in a locked slot
 - **What still works**
    - Dragging an item by hand never loses it; in singleplayer and when hosting, items drag freely into and between locked slots
@@ -286,9 +285,6 @@ Every base has its own Access list. The base's founder decides, player by player
 6. Teams
    - A team groups players under a base's name, on the Team page
    - A team decides who may summon the base's Survivors
-7. If you see "Chest permissions require you to send a bug report"
-   - The Chests and Stations checks could not be set up in this world, so they move together and chests and stations use the game's own lock
-   - Please press Bug Report on the Esc menu so it can be fixed
 
 ### (Client + Server) Work Menu
 
@@ -301,8 +297,6 @@ Run your whole settlement from a Notice Board.
    - Profession pages list the Survivors and every machine in range
 2. Machine schedules
    - Pick the hours at which a machine's +1 or +10 is pressed for you
-   - The machine pulls materials from your chests around it, as if you pressed the button there; you can be anywhere
-   - If materials are missing, that hour is skipped and the schedule stays
    - Today's Schedule lists every planned hour on the board's clock
 3. Exploration
    - Send Survivors to named places in regions whose Ancient Spire your world has unlocked
