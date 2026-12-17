@@ -33,37 +33,7 @@ Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`
 
 **Uninstall:** delete `POWRPROF.dll`. Civil Support can't run beside another mod that also uses a `POWRPROF.dll`.
 
-## Controls
 
-These are the default keys. Change any of them on the Esc menu's **Set Key Binds** page. On-screen keys follow your binds and switch to controller buttons while you use a controller.
-
-| What | Keyboard | Controller |
-|---|---|---|
-| Water Dousing on / off | F8 | RT + View |
-| Dousing: lock the focus | F9 | View + Up |
-| Dousing: focus on you or your aim | Shift + F9 | View + Down |
-| Dousing: arrows or plane | F10 | View + Left |
-| Dousing: still water | Shift + F10 | View + Right |
-| Dousing: radius smaller / larger | [ / ] | LT + Down / LT + Up |
-| Dousing: height smaller / larger | Shift + [ / Shift + ] | RT + Down / RT + Up |
-| Spot Strings: place a post | tap F7 | LB |
-| Spot Strings: remove the last post | Shift + hold F7 | LB + RT |
-| Spot Strings: remove every post | hold F7 | LB + LT + RT |
-| Notice Board Work Menu | Shift + E at a board | LT + L3 |
-| Hammer panel: trim on / off | F6 (panel open, Tab) | View + X |
-| Hammer panel: Solid / Ethereal / Blank | Shift + F6 | L3 + View + X |
-| Hammer panel: Ghost on / off | Shift + F5 | - |
-| Hammer: Fill | hold Shift + left click | LT + X |
-| Hammer: Replace | hold Shift + right click | RB + LT |
-| Hammer projection nearer / farther | ' / ; | LT + Down / LT + Up |
-| Hammer projection left / right | [ / ] | View + Left / View + Right |
-| Hammer projection up / down | - / = | View + Up / View + Down |
-| Survivor Chest Filtering | F6 (Attune panel open) | View + X |
-| Lock / unlock a backpack slot | Alt + left click | LT + RT + X |
-| Make an altar the main altar, or claim an abandoned base | Alt + F5 (in the altar's menu) | - |
-| Subregion borders on the map | K (map open) | D-pad Down |
-| Pick up a chest with its items | hold E | hold Y |
-| Show the versions again | Alt + F9 | - |
 
 ## Small Features
 
@@ -130,8 +100,6 @@ Tell the mod's maker what went wrong, and read the answer in game.
 - **Answer a reply:** click Reply on it, type, press Send Reply. Only the mod's maker gets it.
 - **If the mod's menus never appear:** the game sends one report by itself so the cause can be found. Turn that off with `Start-up Failure Report=0` under `[Client]` in `CivilSupport.ini`.
 
-### (Client + Server) No Surprise Teleports
-The game no longer teleports you back to your altar when it wrongly thinks you are stuck. If you really are stuck, respawn or teleport from the map.
 
 ## Big Features
 
@@ -141,15 +109,15 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
 
 1. Raising the limit
    - Put @ in front of an altar's or Water Dispenser's name: each one raises your limit by one
-   - The map and progress panels show the real count and the raised limit
+   - The map and progress panels show the current count and the raised limit
    - The world's total is capped by the server's Max Altars setting (64 by default, up to 128)
 2. A base and its main altar
-   - A base is every altar whose areas touch
+   - A single base is made of every altar whose areas touch
    - Each base has one main altar; its name starts with % and the text after it is the base's name
-   - Every other altar of the base starts with @
+   - Every other altar placed within the base gains the main name and starts with @... This describes rhe automatic naming sustem; player-changed altar names are not messed with. 
    - The % and @ are hidden in the game's labels, except while you rename
    - To move the main altar, open another altar's menu and press Alt + F5
-   - Added the mod to a world that already has bases? Open an altar's menu in your base and press Alt + F5 to adopt the base: you become its founder, which unlocks its Access page
+   - When added to a world that already has bases, existing hases will have no owner. Open an altar's menu in your base and press Alt + F5 to adopt the base: you become its founder, which unlocks its Access page in the notice board 'Work Menu'.
 3. Names
    - A new base's first altar is named after the land it stands on, like %Frigid Cliffs
    - Altars added later take the base's name, like @Frigid Cliffs
@@ -160,15 +128,16 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - It only gives items: you can take from it, not put into it
    - It can't be picked up or moved; Alt + F5 moves it with the main altar
    - A new base's chest starts with a free Notice Board
+   - The Zone Chest can be hidden for each player wothout impacting how it operates.
 5. When bases change
    - Two bases joining: the larger keeps its name and chest, and the smaller one's items move over
    - A base splitting: the larger piece keeps the name; the other gets a new main altar and name
    - Main altar removed: another altar of the base takes over, chest included
-   - Last altar removed: the chest's items go to the Abandoned Zone Chests list, which a Courier 1 chest can collect
+   - Last altar removed: the chest's items go to the Abandoned Zone Chests list, which a Courier 1 exploration can collect
 
 ### (Client + Server) Subregions
 
-The world is split into 16 subregions. Every base in one subregion shares one crafting inventory, so you can build many bases without breaking crafting menus.
+The world is split into 16 subregions. Every base in one subregion shares their magic chest crafting inventory, so you can build many bases without having to carry loads of materials.
 
 1. Seeing the borders
    - On the map: press K (D-pad Down) to show or hide them
@@ -178,7 +147,7 @@ The world is split into 16 subregions. Every base in one subregion shares one cr
    ![Civil Support subregions](https://github.com/Naptimeshadows/CivilSupportPush/releases/download/v1.0.2.1.1.8/CivilSupport-Subregions-map.png)
 
 2. Which subregion a base is in
-   - Connected altars stay together, in the subregion their base covers most
+   - Connected altars stay together and is assigned to the subregion their base has more space in
    - Players near a base are told when expanding it moves it to another subregion
 3. The floating islands
    - #16, Islands of the Ancients, is the floating islands of Cinder's Cradle (above 1,300 m, close to an island)
