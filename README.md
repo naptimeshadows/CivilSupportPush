@@ -4,6 +4,10 @@ Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`
 
 **Pictures and videos:** [Civil Support on Nexus Mods](https://www.nexusmods.com/enshrouded/mods/519)
 
+**Languages:** Civil Support supports every language the base game does, and follows your game's language setting. Native speakers are welcome to send corrections (Bug Report on the Esc menu).
+- Altar names made by the mod and hauling tags in chest names are translated live: each player sees them in their own language.
+- Hauling tags can be typed in any of these languages.
+
 **Where each feature works**
 - **(Client)** works in your own game, on any server.
 - **(Server)** works wherever the world is hosted: your game in singleplayer, or the dedicated server.
@@ -54,7 +58,7 @@ These are the default keys. Change any of them on the Esc menu's **Set Key Binds
 | Hammer projection left / right | [ / ] | View + Left / View + Right |
 | Hammer projection up / down | - / = | View + Up / View + Down |
 | Survivor Chest Filtering | F6 (Attune panel open) | View + X |
-| Lock / unlock a backpack slot | Alt + left click | RT + X |
+| Lock / unlock a backpack slot | Alt + left click | LT + RT + X |
 | Make an altar the main altar, or claim an abandoned base | Alt + F5 (in the altar's menu) | - |
 | Subregion borders on the map | K (map open) | D-pad Down |
 | Pick up a chest with its items | hold E | hold Y |
@@ -69,9 +73,10 @@ Pick up a chest with everything still inside and set it down somewhere else.
 
 ### (Client) Slot Lock
 Lock backpack slots so their items stay with you.
-- **How:** Alt + left click a backpack slot (RT + X on a controller). A red frame marks it. Do it again to unlock.
+- **How:** Alt + left click a backpack slot (LT + RT + X on a controller). A red frame marks it. Do it again to unlock.
+- **Reminder:** the keys show left of the backpack whenever it is open.
 - **What a lock stops**
-   - Sort, Shift + click, Ctrl + click and Take All leave locked slots alone
+   - Sort, Shift + click, Ctrl + click, Take All and Quick Stack leave locked slots alone
    - Loot, block refunds and furniture you pick up never land in a locked slot
 - **What still works**
    - Dragging an item by hand never loses it; in singleplayer and when hosting, items drag freely into and between locked slots
@@ -184,8 +189,11 @@ Survivors carry finished goods from their workstations into your chests on their
 
 **How to use:** name a chest after what it should hold, such as "Ore", "Food / Seeds" or "*Weapons". The Esc menu's Item Tags page lists every word a chest name understands. Use the Summoning Staff on a Survivor to set their range, and press F6 with the Attune panel open to choose which chests they use.
 
+**Quick Stack respects hauling tags:** a quick stack only puts an item in a chest whose name takes it. An item you placed by hand in a chest named for something else does not pull more of itself in.
+
 1. Item Groups filter what goes into a chest, and show as colored labels
    - Tags are common words for kinds of items; item names and rarities work too
+   - Type tags in your own language; tags, rarities, Relay and Courier typed in English show to each player in their language
    - Add * before the group: this chest takes only that group
    - Add = before the group: only items the chest already holds
    - Add $ before the group: those items are salvaged automatically
