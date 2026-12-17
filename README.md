@@ -114,10 +114,10 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
 2. A base and its main altar
    - A single base is made of every altar whose areas touch
    - Each base has one main altar; its name starts with % and the text after it is the base's name
-   - Every other altar placed within the base gains the main name and starts with @... This describes rhe automatic naming sustem; player-changed altar names are not messed with. 
+   - Every other altar placed within the base gains the main name and starts with @. This describes the automatic naming system; player-changed altar names are not messed with. 
    - The % and @ are hidden in the game's labels, except while you rename
    - To move the main altar, open another altar's menu and press Alt + F5
-   - When added to a world that already has bases, existing hases will have no owner. Open an altar's menu in your base and press Alt + F5 to adopt the base: you become its founder, which unlocks its Access page in the notice board 'Work Menu'.
+   - When added to a world that already has bases, existing bases will have no owner. Open an altar's menu in your base and press Alt + F5 to adopt the base: you become its founder, which unlocks its Access page in the notice board 'Work Menu'.
 3. Names
    - A new base's first altar is named after the land it stands on, like %Frigid Cliffs
    - Altars added later take the base's name, like @Frigid Cliffs
@@ -128,7 +128,7 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - It only gives items: you can take from it, not put into it
    - It can't be picked up or moved; Alt + F5 moves it with the main altar
    - A new base's chest starts with a free Notice Board
-   - The Zone Chest can be hidden for each player wothout impacting how it operates.
+   - The Zone Chest can be hidden for each player without impacting how it operates.
 5. When bases change
    - Two bases joining: the larger keeps its name and chest, and the smaller one's items move over
    - A base splitting: the larger piece keeps the name; the other gets a new main altar and name
@@ -147,7 +147,7 @@ The world is split into 16 subregions. Every base in one subregion shares their 
    ![Civil Support subregions](https://github.com/Naptimeshadows/CivilSupportPush/releases/download/v1.0.2.1.1.8/CivilSupport-Subregions-map.png)
 
 2. Which subregion a base is in
-   - Connected altars stay together and is assigned to the subregion their base has more space in
+   - Connected altars stay together and are assigned to the subregion their base has more space in
    - Players near a base are told when expanding it moves it to another subregion
 3. The floating islands
    - #16, Islands of the Ancients, is the floating islands of Cinder's Cradle (above 1,300 m, close to an island)
