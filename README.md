@@ -164,38 +164,43 @@ Survivors carry finished goods from their workstations into your chests on their
 1. Item Groups filter what goes into a chest, and show as colored labels
    - Tags are common words for kinds of items; item names and rarities work too
    - Type tags in your own language; tags, rarities, Relay and Courier show to each player in their own language, whatever language they were typed in
-   - Add * before the group: this chest takes only that group
-   - Add = before the group: only items the chest already holds
-   - Add $ before the group: those items are salvaged automatically
-   - Add ^ before the group: those items are deleted automatically
-   - Add # before the group to keep those items out: "Equipment / #Helmets" takes all equipment except helmets
-   - Use / for OR and & for AND, with a space on either side
-   - Put ( ) around alternatives to link each of them: "$Common & ( Weapon / Helmet )" works the same as "$Common & Weapon / $Common & Helmet"
-   - A modifier in front of a bracket applies to everything inside: "=( Helmet / Boots )" works the same as "=Helmet / =Boots"
-   - A modifier touches its group: "#Helmets", not "# Helmets"
-   - Spacing is fixed for you: "Crop/Plant" becomes "Crop / Plant"
-   - A name that still isn't a hauling name gets you an alert that says why
    - A word that is no tag is ignored and shows white, so your own words can sit in a name: "Naptime / Trophies" still takes trophies
-   - Marked chests are filled first, nearest first: * then = then $ then ^, then plain chests by best match
    - Groups only steer automatic moving; you can still put anything in a chest by hand
-2. Relay Groups pass items from chest to chest
+2. Modifiers go in front of a group and change what the chest does with it
+   - `*` this chest takes only that group
+   - `=` only items the chest already holds
+   - `$` those items are salvaged automatically
+   - `^` those items are deleted automatically
+   - `#` keeps those items out: "Equipment / #Helmets" takes all equipment except helmets
+   - A modifier touches its group: "#Helmets", not "# Helmets"
+   - A chest named only with # groups takes anything else from workstations, and nothing from Relay chests
+   - Marked chests are filled first, nearest first: * then = then $ then ^, then plain chests by best match
+3. Separators join groups
+   - ` / ` is OR: "Food / Seeds" takes food or seeds
+   - ` & ` is AND: "Ore & Epic" takes only epic ores
+   - Inside an & link, # removes only its own piece: "$Equipment & #Legendary" salvages equipment that is not legendary
+   - `( )` around alternatives links each of them: "$Common & ( Weapon / Helmet )" works the same as "$Common & Weapon / $Common & Helmet"
+   - A modifier in front of a bracket applies to everything inside: "=( Helmet / Boots )" works the same as "=Helmet / =Boots"
+   - One level of brackets only: no brackets inside brackets
+   - Every separator needs a space on either side; spacing is fixed for you: "Crop/Plant" becomes "Crop / Plant"
+   - A name that still isn't a hauling name gets you an alert that says why
+4. Relay Groups pass items from chest to chest
    - Numbers 1-10: a Relay chest sends its items to a Relay chest with a bigger number
    - Relay 10 sends its items out to your named chests
    - A Relay chest with a group keeps that group: "Furniture / Relay 1" sends out everything except furniture
-3. Courier Groups let Survivors carry items between bases through Exploration
+5. Courier Groups let Survivors carry items between bases through Exploration
    - Numbers 1-20 let you plan separate routes
    - Courier chests are left alone by hauling unless you add h before the number ("Courier h3")
    - A base with a % main altar is a Courier stop
-4. Custom Tags are groups you make yourself, on Esc > Item Tags > Custom Tags
+6. Custom Tags are groups you make yourself, on Esc > Item Tags > Custom Tags
    - Press New, type a name, and press Set; then type a tag or an item's name and press Add
    - A list of matches shows as you type; click one to add it
    - A chest named with a custom tag takes everything inside that tag, before any other group
    - Click a row to open it: Set renames it, a click on an entry removes it, Delete (two clicks) removes the tag
    - The whole server shares one list, and anyone can change it
    - Typing needs a keyboard; a controller can read the page
-5. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
-6. A red ! over a Survivor's head shows when they start hauling
-
+7. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
+8. A red ! over a Survivor's head shows when they start hauling
 **When Survivors haul:** when a machine finishes a recipe, a crop ripens, an animal has new produce, or a Relay chest gets new items, the matching Survivors within 50 m come. Everyone also makes a round at dawn and dusk.
 
 **Examples of chest names**
@@ -209,6 +214,8 @@ Survivors carry finished goods from their workstations into your chests on their
 | Weapons / $Uncommon | weapons; uncommon ones are salvaged |
 | $Common & ( Weapon / Helmet ) | common weapons and common helmets, salvaged |
 | =( Helmet / Boots ) | helmets and boots of kinds the chest already holds |
+| $Equipment & #Legendary | equipment that is not legendary, salvaged |
+| Ore & Epic | epic ores only |
 | Naptime / Trophies | trophies; "Naptime" is just your own word |
 | Bad Guy Loot | whatever you put inside your custom tag "Bad Guy Loot" |
 | Relay 1 | a drop-off chest: its items move on to a higher Relay chest |
