@@ -6,7 +6,8 @@ Quality-of-life and settlement features for Enshrouded. One file (`POWRPROF.dll`
 
 **Languages:** Civil Support supports every language the base game does, and follows your game's language setting. Native speakers are welcome to send corrections (Bug Report on the Esc menu).
 - Altar names made by the mod and hauling tags in chest names are translated live: each player sees them in their own language.
-- Hauling tags can be typed in any of these languages.
+- It works both ways: type a hauling tag, a rarity, Relay or Courier in any of these languages, and players with other language settings read it in theirs. A chest named "Bois" in a French game reads "Wood" in an English one.
+- Your own words in a name stay as you wrote them.
 
 **Where each feature works**
 - **(Client)** works in your own game, on any server.
@@ -193,7 +194,7 @@ Survivors carry finished goods from their workstations into your chests on their
 
 1. Item Groups filter what goes into a chest, and show as colored labels
    - Tags are common words for kinds of items; item names and rarities work too
-   - Type tags in your own language; tags, rarities, Relay and Courier typed in English show to each player in their language
+   - Type tags in your own language; tags, rarities, Relay and Courier show to each player in their own language, whatever language they were typed in
    - Add * before the group: this chest takes only that group
    - Add = before the group: only items the chest already holds
    - Add $ before the group: those items are salvaged automatically
