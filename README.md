@@ -143,6 +143,7 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - Every other altar of the base starts with @
    - The % and @ are hidden in the game's labels, except while you rename
    - To move the main altar, open another altar's menu and press Alt + F5
+   - Added the mod to a world that already has bases? Open an altar's menu in your base and press Alt + F5 to adopt the base: you become its founder, which unlocks its Access page
 3. Names
    - A new base's first altar is named after the land it stands on, like %Frigid Cliffs
    - Altars added later take the base's name, like @Frigid Cliffs
