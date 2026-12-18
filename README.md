@@ -313,6 +313,13 @@ Place blocks you can walk through or see through, swap blocks without tearing th
    - Q + the mouse wheel also moves it
 4. Fly Mode
    - Height can follow the camera or stay where you set it (Esc menu)
+5. Complex Blocks (single faces of a block or terrain)
+   - Turn on Place Complex Blocks on the Esc menu; the server needs Enable Complex Blocks (on by default)
+   - Hold T and press the arrow keys (north, south, east, west), Space (top) or Ctrl (bottom): the faces you can walk in through
+   - Hold G and press the same keys: the faces that are drawn
+   - You can always walk back out of a block you are inside
+   - Your face choices stay until you leave the world or teleport
+   - Controller: hold LB + RB (walk-through) or LB + RB + LT (drawn), then the D-pad, Y (top) or A (bottom)
 
 ### (Client) Water Dousing
 
@@ -340,6 +347,7 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | Aim Distance | 1 / 0 | 1 |
 | NPC Alert Icon (the red ! over a hauling Survivor) | 1 / 0 | 1 |
 | Ethereal Block Opacity | 5 to 100 (%) | 80 |
+| Place Complex Blocks | 1 / 0 | 0 |
 | Auto Update | 1 / 0 | 1 |
 | Start-up Failure Report (file only, not on the Esc menu) | 1 / 0 | 1 |
 | Sign Text Range | 3 to 100 (m) | 9 |
@@ -360,6 +368,7 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | RelayHaulRange | How far (10 to 200 m) the relay faeries carry items to the next chest | 50 |
 | CourierSpeed | Meters a courier covers in 15 seconds (10 to 2500) | 100 |
 | MaxAltars | How many Flame Altars a world may have in all (16 to 128, in steps of 4 on the Esc menu) | 64 |
+| EnableComplexBlocks | 1: players who turned on Place Complex Blocks can give blocks walk-through and drawn faces. 0: nobody can place them here; the ones already placed keep working | 1 |
 | AutoUpdate | Dedicated server only. 1: newer releases are downloaded and run from the next restart | 1 |
 
 ## Files you might open
