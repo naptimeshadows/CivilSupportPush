@@ -57,11 +57,38 @@ Lock backpack slots so their items stay with you.
    - Your locks only affect you, and are kept per character
 
 ### (Client) Spot Strings
-Leave a trail of see-through posts and follow the line back.
-- **Place a post:** tap F7.
-- **Take the last post back:** hold Shift + F7.
-- **Clear them all:** hold F7.
-- **Color:** on the Esc menu. Posts hide behind walls and terrain.
+Set a waypoint on the map and follow glowing posts along a walking route to it.
+- **How:** place a map waypoint. Posts appear where the route turns, joined by a bright string, and move ahead as you walk.
+- **Where it works:** single player, hosting and any server, including servers without Civil Support.
+- **Distance:** the Spot Strings row on the Esc menu sets how near the waypoint must be before posts show (Off, 50, 100, 500, 1000, 5000 m, Any).
+- **Color:** six colors on the Esc menu's Color Settings.
+- **No route:** when no footpath up to 5000 m long reaches the waypoint, an alert says so and nothing is drawn.
+
+### (Client) Gem Slots in all Gear
+Epic and Legendary armor, rings and offhands gain one gem slot at max level.
+- **How:** socket a gem at the gem forge as you would for a weapon.
+- **Effect:** gems in gear worn in the main slots act on every weapon you use.
+- **Where it works:** any server, including servers without Civil Support.
+
+### (Client) Damage Type Reminders
+Enemy health bars remember what works.
+- **How:** hit an enemy with a damage type. Once your character has found it out, that kind of enemy shows the type's icon beside its level.
+- **Marks:** green up = weak to it, yellow down = resists it, red = immune. Types that do normal damage show nothing.
+- **Where it works:** any server, including servers without Civil Support.
+
+### (Client) Game Progress Panel
+Hide the game's progress panel.
+- **How:** the Game Progress Panel row on the Esc menu, On or Off.
+
+### (Server) Bench Sleep
+Sit on a bench by day to pass the day, the way beds pass the night. Nothing to set up.
+
+### (Server) Survivor Routines
+Survivors look busy.
+- **At work:** a Survivor whose machine is crafting goes to it, works at it, and walks to a chest and back.
+- **Free time:** with nothing crafting, a Survivor visits its best friends in the base. Friendships grow between Survivors placed near each other.
+- **Doors:** Survivors open and walk through doors on their way.
+- **Turn off:** Survivor Routines on the Esc menu's Server Settings. Looks only; hauling is unchanged.
 
 ### (Server) Warmth Levels
 Frost Resistance from furniture, equipment and consumables adds to your comfort level. Nothing to set up.
@@ -113,7 +140,8 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - The world's total is capped by the server's Max Altars setting (64 by default, up to 128)
 2. A base and its main altar
    - A single base is made of every altar whose areas touch
-   - Each base has one main altar; its name starts with % and the text after it is the base's name
+   - Each base has one main altar; when its name starts with %, the text after it is the base's name
+   - A base doesn't need a % altar: without one, the base takes the name of the altar renamed last
    - Every other altar placed within the base gains the main name and starts with @. This describes the automatic naming system; player-changed altar names are not messed with. 
    - The % and @ are hidden in the game's labels, except while you rename
    - To move the main altar, open another altar's menu and press Alt + F5
@@ -127,7 +155,7 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - A small chest on the main altar's corner that holds what your explorers bring back
    - It only gives items: you can take from it, not put into it
    - It can't be picked up or moved; Alt + F5 moves it with the main altar
-   - A new base's chest starts with a free Notice Board
+   - A new base's chest starts with a free Notice Board, a Camp Bed and a Rustic Bench
    - The Zone Chest can be hidden for each player without impacting how it operates.
 5. When bases change
    - Two bases joining: the larger keeps its name and chest, and the smaller one's items move over
@@ -191,16 +219,22 @@ Survivors carry finished goods from their workstations into your chests on their
 5. Courier Groups let Survivors carry items between bases through Exploration
    - Numbers 1-20 let you plan separate routes
    - Courier chests are left alone by hauling unless you add h before the number ("Courier h3")
-   - A base with a % main altar is a Courier stop
-6. Custom Tags are groups you make yourself, on Esc > Item Tags > Custom Tags
+   - A base with a name is a Courier stop
+6. Random Groups make a chest's modifiers work by chance
+   - "Random 60" takes every item, and the modifier in front of it works 60% of the time ("Random" alone is 50)
+   - `^` and `$` are rolled for each item: "^Random 60" deletes about 60% of what arrives and keeps the rest
+   - `*`, `=` and `#` are rolled when an item goes in; once the roll hits, they stay on for the rest of the in-game day
+   - Each chest has its own roll, and Quick Stack follows it
+   - Random can't be part of a custom tag
+7. Custom Tags are groups you make yourself, on Esc > Item Tags > Custom Tags
    - Press New, type a name, and press Set; then type a tag or an item's name and press Add
    - A list of matches shows as you type; click one to add it
    - A chest named with a custom tag takes everything inside that tag, before any other group
    - Click a row to open it: Set renames it, a click on an entry removes it, Delete (two clicks) removes the tag
    - The whole server shares one list, and anyone can change it
    - Typing needs a keyboard; a controller can read the page
-7. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
-8. A red ! over a Survivor's head shows when they start hauling
+8. Survivor Chest Filtering switches a Survivor between any, magic, or non-magic chests
+9. A red ! over a Survivor's head shows when they start hauling
 **When Survivors haul:** when a machine finishes a recipe, a crop ripens, an animal has new produce, or a Relay chest gets new items, the matching Survivors within 50 m come. Everyone also makes a round at dawn and dusk.
 
 **Examples of chest names**
@@ -218,6 +252,7 @@ Survivors carry finished goods from their workstations into your chests on their
 | Ore & Epic | epic ores only |
 | Naptime / Trophies | trophies; "Naptime" is just your own word |
 | Bad Guy Loot | whatever you put inside your custom tag "Bad Guy Loot" |
+| ^Random 60 | everything; about 60% of what arrives is deleted |
 | Relay 1 | a drop-off chest: its items move on to a higher Relay chest |
 | Furniture / Relay 1 | keeps furniture, sends everything else on |
 | Courier h3 | cargo for courier run 3 that Survivors may also fill by hauling |
@@ -271,6 +306,12 @@ Every base has its own Access list. The base's founder decides, player by player
 6. Teams
    - A team groups players under a base's name, on the Team page
    - A team decides who may summon the base's Survivors
+7. Zone Chest Relay
+   - Tick Zone Chest Relay on the Access page: that base's Altar Zone Chest works as a Relay chest
+   - Exploration finds and raid spoils then flow on into the base's Relay chests
+8. Battleground
+   - Set Battleground on the Access page: Off, or a heat level from 30% to 100%
+   - Every unlocked region counts at least that much heat against this base (see Exploration Heat and Raids)
 
 ### (Client + Server) Work Menu
 
@@ -289,9 +330,44 @@ Run your whole settlement from a Notice Board.
    - They really leave home, and their finds come back to your base's Altar Zone Chest
    - Explorations and courier runs can repeat daily
    - Status tiles show who is out, where, and for how long
-4. Alerts
+4. Network
+   - The Network button opens one window with everything in the magic chests of the board's crafting network
+   - It lists the bases of the board's subregion where you hold the Chests check; the Bases button picks which ones count
+   - Take items with the game's own inventory clicks: a stack, a split amount, or straight to the action bar
+   - Your backpack and action bar show beside it: deposit a stack, a split amount, or every stack the network already holds (R)
+   - Deposits go to the chests your hauling names choose; locked slots are left alone
+   - Search, sort by name or amount, and Refill tops up the stacks you carry
+5. Alerts
    - When a scheduled hour starts something, every player gets one alert line for it
-5. The Summoning Staff highlights the stations and chests a Survivor serves
+6. The Summoning Staff highlights the stations and chests a Survivor serves
+
+### (Server) Exploration Heat and Raids
+
+Exploring a region stirs it up. Enough heat, and that region's enemies follow your Survivors home at night.
+
+**How to use:** Allow Exploration Heat is on by default (Esc menu, Server Settings). The region list on the Exploration page shows each region's heat against your base.
+
+1. Heat
+   - A finished exploration adds 1% heat for every 5 minutes it lasted, to its Survivor's base
+   - Every region loses 5% at dawn
+   - Each altar and each assigned Survivor in a base raises the heat used against it by 10%
+2. Raids
+   - At sundown every region rolls its heat as the chance to send a wave at the base
+   - Each wave that shows up takes 20% off that region's heat; the region rolls again until a roll fails
+   - Waves are made of one faction's own enemy groups, sized by the heat; a boss can join
+   - Enemy level follows the players at the base
+   - Later waves sneak in: half of them appear inside the base
+3. During a raid
+   - Alerts name the base and the regions attacking it, and the map shows a red figure for each raider
+   - Raiders can't change terrain, blocks or placed furniture, and tamed animals in the base can't be hurt
+   - Your own weapon, spell and blast hits don't damage the base either while it is under attack; the hammer still places and removes
+   - Raiders can't be looted; spoils for each finished wave go to the base's Altar Zone Chest
+   - With Raid Cancels at Dawn on (the default), every raid ends at sunrise
+   - Notice Boards with no name show "Under siege" and the enemies left; a board you named is left alone
+   - Emergency: Alt+F3 ends the attack at once. Every raider is removed, no more waves come, and there are no spoils (single player and hosting: every raid; joined to a server: the base you stand in)
+4. Peaceful bases and chosen battlegrounds
+   - Battleground (Access page) gives one base a heat level of its own in every unlocked region
+   - With Allow Exploration Heat off, only Battleground counts: raids come to the bases you chose, and every other base stays peaceful
 
 ### (Client + Server) Improved Construction Hammer
 
@@ -315,11 +391,11 @@ Place blocks you can walk through or see through, swap blocks without tearing th
    - Height can follow the camera or stay where you set it (Esc menu)
 5. Complex Blocks (single faces of a block or terrain)
    - Turn on Place Complex Blocks on the Esc menu; the server needs Enable Complex Blocks (on by default)
-   - Hold T and press the arrow keys (north, south, east, west), Space (top) or Ctrl (bottom): the faces you can walk in through
+   - Hold T and press the arrow keys (north, south, east, west), Ctrl (top) or Space (bottom): the faces you can walk in through
    - Hold G and press the same keys: the faces that are drawn
    - You can always walk back out of a block you are inside
    - Your face choices stay until you leave the world or teleport
-   - Controller: hold LB + RB (walk-through) or LB + RB + LT (drawn), then the D-pad, Y (top) or A (bottom)
+   - Controller: hold LB + RB (walk-through) or LB + RB + LT (drawn), then the D-pad, R3 (top) or A (bottom)
 
 ### (Client) Water Dousing
 
@@ -356,6 +432,9 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | World Alerts Colour | #RRGGBB | #FFD670 |
 | Hauling Colour, one per top group | #RRGGBB | a color per group |
 | Hauling Colour for Custom Tags | #RRGGBB | #C8F0FF |
+| Spot Strings | Off, 50 m, 100 m, 500 m, 1000 m, 5000 m, Any | 1000 m |
+| Spot Strings Color | one of six colors | Blue |
+| Game Progress Panel | 1 / 0 | 1 |
 
 **[Server]: where the world runs** (your game in singleplayer or hosting; the dedicated server's own file otherwise)
 
@@ -364,10 +443,18 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | VillagersAllProfessions | 0: villagers (citizens, Bards, Trader, Barber) haul Relay chests only. 1: they also unload every machine, crop, tree and animal | 0 |
 | RelayPings | 1: a Relay chest that gets new items calls the villagers within 50 m | 1 |
 | RelayFae | 1: "relay faeries" move each Relay chest's items on by themselves, with no villager needed | 0 |
-| RelayExplorationLoot | 1: each base's Altar Zone Chest works as a Relay chest, so Exploration finds flow into your Relay chests | 0 |
+| RelayExplorationLoot | Older setting: the starting value of Zone Chest Relay for a base that never set it on its Access page | 0 |
 | RelayHaulRange | How far (10 to 200 m) the relay faeries carry items to the next chest | 50 |
 | CourierSpeed | Meters a courier covers in 15 seconds (10 to 2500) | 100 |
 | MaxAltars | How many Flame Altars a world may have in all (16 to 128, in steps of 4 on the Esc menu) | 64 |
+| ExplorationHeat | 1: explorations add heat to their region, and heat brings raids. 0: only a base's Battleground value counts | 1 |
+| DaytimeRaids | 1: a raid with enough heat keeps sending waves after dawn | 0 |
+| RaidCancelsAtDawn | 1: every raid ends at sunrise, with spoils for what was killed | 1 |
+| RaidDestruction | 1: raids damage terrain, blocks and furniture as the plain game would | 0 |
+| PvpDestruction | 1: players with their PVP check on can destroy furniture and farm animals in that base (Safeguard Furniture still protects furniture) | 0 |
+| SaveRaids (file only) | 1: a running raid is kept across a server restart | 1 |
+| FellRaiding | 1: each region's Fell groups can raid too | 0 |
+| SurvivorRoutines | 1: Survivors work at crafting machines and visit friends | 1 |
 | EnableComplexBlocks | 1: players who turned on Place Complex Blocks can give blocks walk-through and drawn faces. 0: nobody can place them here; the ones already placed keep working | 1 |
 | AutoUpdate | Dedicated server only. 1: newer releases are downloaded and run from the next restart | 1 |
 
