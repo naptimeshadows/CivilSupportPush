@@ -62,6 +62,7 @@ Set a waypoint on the map and follow glowing posts along a walking route to it.
 - **Where it works:** single player, hosting and any server, including servers without Civil Support.
 - **Distance:** the Spot Strings row on the Esc menu sets how near the waypoint must be before posts show (Off, 50, 100, 500, 1000, 5000 m, Any).
 - **Color:** six colors on the Esc menu's Color Settings.
+- **In the dark:** the string casts a faint light in its color on the ground and walls beside it, so the line can be seen at night.
 - **No route:** when no footpath up to 5000 m long reaches the waypoint, an alert says so and nothing is drawn.
 
 ### (Client) Gem Slots in all Gear
