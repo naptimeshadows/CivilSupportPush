@@ -355,13 +355,14 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
    - At sundown every region rolls its heat as the chance to send a wave at the base
    - Each wave that shows up takes 20% off that region's heat; the region rolls again until a roll fails
    - Waves are made of one faction's own enemy groups, sized by the heat; a boss can join
-   - Enemy level follows the players at the base
+   - Raid level: 90% of the highest player level at the base plus the number of players there when the raid starts; it stays the same for the whole raid
    - Later waves sneak in: half of them appear inside the base
 3. During a raid
    - Alerts name the base and the regions attacking it, and the map shows a red figure for each raider
    - Raiders can't change terrain, blocks or placed furniture, and tamed animals in the base can't be hurt
    - Your own weapon, spell and blast hits don't damage the base either while it is under attack; the hammer still places and removes
    - Raiders can't be looted; spoils for each finished wave go to the base's Altar Zone Chest
+   - Adversarial: players inside the base below the raid's level get more damage on each hit, less damage from each hit, and health, mana and stamina regeneration. The bigger the level gap, the bigger the help; more altars and assigned Survivors raise the damage values
    - With Raid Cancels at Dawn on (the default), every raid ends at sunrise
    - Notice Boards with no name show "Under siege" and the enemies left; a board you named is left alone
    - Emergency: Alt+F3 ends the attack at once. Every raider is removed, no more waves come, and there are no spoils (single player and hosting: every raid; joined to a server: the base you stand in)
@@ -387,6 +388,7 @@ Place blocks you can walk through or see through, swap blocks without tearing th
    - Turn on Refined Hammer Control on the Esc menu
    - ' and ; move it nearer and farther (1 m to 64 m); [ ] left and right; - = up and down
    - Q + the mouse wheel also moves it
+   - The game's snapping to nearby blocks starts from the moved spot
 4. Fly Mode
    - Height can follow the camera or stay where you set it (Esc menu)
 5. Complex Blocks (single faces of a block or terrain)
