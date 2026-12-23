@@ -63,7 +63,9 @@ Set a waypoint on the map and follow glowing posts along a walking route to it.
 - **Distance:** the Spot Strings row on the Esc menu sets how near the waypoint must be before posts show (Off, 50, 100, 500, 1000, 5000 m, Any).
 - **Color:** six colors on the Esc menu's Color Settings.
 - **In the dark:** the string casts a faint light in its color on the ground and walls beside it, so the line can be seen at night.
-- **No route:** when no footpath up to 5000 m long reaches the waypoint, an alert says so and nothing is drawn.
+- **Fast start:** a rough route over the land is worked out first, so the first posts show within a second; the exact footpath follows in 50 m pieces as you move.
+- **Glider:** with a glider equipped, any way down counts as a route, and the posts lead you to the jump-off point.
+- **No exact route:** when no footpath reaches the waypoint, the posts lead you as near as they can, and an alert says "No precise path available" when you are within 100 m of the route's end and again when you arrive there.
 
 ### (Client) Gem Slots in all Gear
 Epic and Legendary armor, rings and offhands gain one gem slot at max level.
@@ -75,6 +77,8 @@ Epic and Legendary armor, rings and offhands gain one gem slot at max level.
 Enemy health bars remember what works.
 - **How:** hit an enemy with a damage type. Once your character has found it out, that kind of enemy shows the type's icon beside its level.
 - **Marks:** green up = weak to it, yellow down = resists it, red = immune. Types that do normal damage show nothing.
+- **Bosses:** the boss health bar shows the same icons in a row under the boss's name.
+- **Show Health Bars:** this Esc menu row (Off, or 10 m to 100 m) shows the health bar, level and known icons of creatures within that distance before a fight starts. Once combat begins, the game's own rules take over.
 - **Where it works:** any server, including servers without Civil Support.
 
 ### (Client) Game Progress Panel
@@ -361,6 +365,7 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
 3. During a raid
    - Alerts name the base and the regions attacking it, and the map shows a red figure for each raider
    - Raiders can't change terrain, blocks or placed furniture, and tamed animals in the base can't be hurt
+   - The same protection covers the 64 m around the base while the raid lasts
    - Your own weapon, spell and blast hits don't damage the base either while it is under attack; the hammer still places and removes
    - Raiders can't be looted; spoils for each finished wave go to the base's Altar Zone Chest
    - Adversarial: players inside the base below the raid's level get more damage on each hit, less damage from each hit, and health, mana and stamina regeneration. The bigger the level gap, the bigger the help; more altars and assigned Survivors raise the damage values
@@ -438,6 +443,7 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | Spot Strings | Off, 50 m, 100 m, 500 m, 1000 m, 5000 m, Any | 1000 m |
 | Spot Strings Color | one of six colors | Blue |
 | Game Progress Panel | 1 / 0 | 1 |
+| Show Health Bars | Off, 10 m to 100 m in steps of 10 | Off |
 
 **[Server]: where the world runs** (your game in singleplayer or hosting; the dedicated server's own file otherwise)
 
