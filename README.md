@@ -108,6 +108,16 @@ Survivors look busy.
 ### (Server) Warmth Levels
 Frost Resistance from furniture, equipment and consumables adds to your comfort level. Nothing to set up.
 
+### (Server) CS Status Effects
+New buffs that reward how you spend your time. They show with your other buffs and on the character page.
+- **Enlightened:** 2 in-game hours out of shelter adds your level to Mana Regeneration
+- **Focused:** 2 in-game hours Sheltered adds your level to Stamina Regeneration
+- **Annoyed:** 2 in-game hours Enshrouded adds 10% to all damage you deal
+- **Serene:** 2 in-game hours sitting adds your warmth level to Health Regeneration
+- Each one stays at 10 minutes while its cause lasts, then counts down
+- Time you pass on a bench or in a bed counts, so resting earns them sooner
+- **Turn off:** CS Status Effects on the Esc menu's Server Settings.
+
 ### (Server) Sparkworks Filters
 More choices for "Triggered by" on Sparkworks parts.
 - **Player:** players only (no longer catches Survivors).
@@ -157,13 +167,14 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - A single base is made of every altar whose areas touch
    - Each base has one main altar; when its name starts with %, the text after it is the base's name
    - A base doesn't need a % altar: without one, the base takes the name of the altar renamed last
+   - A base always has a name: one with no named altar at all gets a region name on its main altar
    - Every other altar placed within the base gains the main name and starts with @. This describes the automatic naming system; player-changed altar names are not messed with. 
    - The % and @ are hidden in the game's labels, except while you rename
    - To move the main altar, open another altar's menu and press Alt + F5
    - When added to a world that already has bases, existing bases will have no owner. Open an altar's menu in your base and press Alt + F5 to adopt the base: you become its founder, which unlocks its Access page in the notice board 'Work Menu'.
 3. Names
    - A new base's first altar is named after the land it stands on, like %Frigid Cliffs
-   - Altars added later take the base's name, like @Frigid Cliffs
+   - Altars added later take the base's name, like @Frigid Cliffs, whether or not the base has a % altar
    - A name you give an altar is kept; only the % or @ in front may change
    - Start a name with % to make it the base's name (when the base has none)
 4. The Altar Zone Chest
@@ -177,6 +188,10 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - A base splitting: the larger piece keeps the name; the other gets a new main altar and name
    - Main altar removed: another altar of the base takes over, chest included
    - Last altar removed: the chest's items go to the Abandoned Zone Chests list, which a Courier 1 exploration can collect
+6. Altars on the map
+   - A base with a % altar shows only that altar on the map to players who are not on its Access list
+   - A base with no % altar shows all of its altars
+   - Click an altar on the map and choose Deactivate to remove it from afar: the base's founder and the server's Admins can
 
 ### (Client + Server) Subregions
 
@@ -309,7 +324,7 @@ Every base has its own Access list. The base's founder decides, player by player
 3. The founder
    - Whoever places a base's first altar is its founder
    - Only the founder sets the base's main altar
-   - Abandon Base gives up the founder's seat and keeps everything else
+   - Abandon Base gives up the founder's seat and keeps everything else; the server's Admins can do this on any base
    - Alt + F5 at a base with no founder claims it
 4. PVP
    - Tick PVP on a row: inside that base, two players who both have the PVP check can hurt each other and can't heal each other
@@ -318,15 +333,22 @@ Every base has its own Access list. The base's founder decides, player by player
 5. Hidden Base
    - Tick Hidden Base at the bottom right of the Access page
    - The base's Flame Altars leave the map for everyone who is not on the list, and those players can't respawn there
+   - The game no longer hands a hidden base's altar to a new player who appears nearby: they keep their own spawn
+   - Those players also get no "Entering" alert and see no base border with the Construction Hammer out
 6. Teams
    - A team groups players under a base's name, on the Team page
    - A team decides who may summon the base's Survivors
+   - To put a whole team on a base's Access list, pick it in the Access page's Player Lookup: teams are listed first
 7. Zone Chest Relay
-   - Tick Zone Chest Relay on the Access page: that base's Altar Zone Chest works as a Relay chest
+   - Tick Zone Chest Relay on the Access page: that base's Altar Zone Chest works as a Relay chest (off for a new base)
    - Exploration finds and raid spoils then flow on into the base's Relay chests
 8. Battleground
    - Set Battleground on the Access page: Off, or a heat level from 30% to 100%
    - Every unlocked region counts at least that much heat against this base (see Exploration Heat and Raids)
+9. Relay Faeries
+   - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed
+   - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
+   - Bases that existed before this check keep what the server's old setting gave them
 
 ### (Client + Server) Work Menu
 
@@ -379,6 +401,7 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
    - The same protection covers the 64 m around the base while the raid lasts
    - Your own weapon, spell and blast hits don't damage the base either while it is under attack; the hammer still places and removes
    - Raiders can't be looted; spoils for each finished wave go to the base's Altar Zone Chest
+   - A creature that a raider makes (a Queen's critters, summoned wisps) is a raider too: it leaves with the raid and gives no spoils
    - Adversarial: players inside the base below the raid's level get more damage on each hit, less damage from each hit, and health, mana and stamina regeneration. The bigger the level gap, the bigger the help; more altars and assigned Survivors raise the damage values
    - With Raid Cancels at Dawn on (the default), every raid ends at sunrise
    - Notice Boards with no name show "Under siege" and the enemies left; a board you named is left alone
@@ -470,7 +493,7 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 |---|---|---|
 | VillagersAllProfessions | 0: villagers (citizens, Bards, Trader, Barber) haul Relay chests only. 1: they also unload every machine, crop, tree and animal | 0 |
 | RelayPings | 1: a Relay chest that gets new items calls the villagers within 50 m | 1 |
-| RelayFae | 1: "relay faeries" move each Relay chest's items on by themselves, with no villager needed | 0 |
+| RelayFae | Older setting: the starting value of Relay Faeries for a base that existed before the Access page had the check | 0 |
 | RelayExplorationLoot | Older setting: the starting value of Zone Chest Relay for a base that never set it on its Access page | 0 |
 | RelayHaulRange | How far (10 to 200 m) the relay faeries carry items to the next chest | 50 |
 | CourierSpeed | Meters a courier covers in 15 seconds (10 to 2500) | 100 |
@@ -480,6 +503,7 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | RaidCancelsAtDawn | 1: every raid ends at sunrise, with spoils for what was killed | 1 |
 | RaidDestruction | 1: raids damage terrain, blocks and furniture as the plain game would | 0 |
 | PvpDestruction | 1: players with their PVP check on can destroy furniture and farm animals in that base (Safeguard Furniture still protects furniture) | 0 |
+| StatusEffects | 1: players get the mod's status effects (Enlightened, Focused, Annoyed, Serene) | 1 |
 | SaveRaids (file only) | 1: a running raid is kept across a server restart | 1 |
 | FellRaiding | 1: each region's Fell groups can raid too | 0 |
 | SurvivorRoutines | 1: Survivors work at crafting machines and visit friends | 1 |
