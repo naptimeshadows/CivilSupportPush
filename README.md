@@ -79,6 +79,16 @@ Enemy health bars remember what works.
 - **Marks:** green up = weak to it, yellow down = resists it, red = immune. Types that do normal damage show nothing.
 - **Bosses:** the boss health bar shows the same icons in a row under the boss's name.
 - **Show Health Bars:** this Esc menu row (Off, or 10 m to 100 m) shows the health bar, level and known icons of creatures within that distance before a fight starts. Once combat begins, the game's own rules take over.
+- **Immune:** a hit the enemy is immune to reveals every damage type that kind of enemy is immune to.
+- **Where it works:** any server, including servers without Civil Support.
+
+### (Client) Screen Colors
+Tune the colors of the whole game, with filters for colorblindness.
+- **How:** the Color Settings tab of the Esc menu.
+- **Rows:** Saturation, Brightness, Contrast and Warm Tint change the whole picture.
+- **Color Filter:** Protanopia, Deuteranopia, Tritanopia or Grayscale; Filter Intensity sets how strongly it is applied.
+- **Menus too:** your colors also apply on the main menu and loading screens.
+- **Map Saturation:** with the map open, [ and ] (D-pad Left / Right) or a click on the arrows beside the value change the map's own saturation.
 - **Where it works:** any server, including servers without Civil Support.
 
 ### (Client) Game Progress Panel
@@ -356,6 +366,7 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
    - A finished exploration adds 1% heat for every 5 minutes it lasted, to its Survivor's base
    - Every region loses 5% at dawn
    - Each altar and each assigned Survivor in a base raises the heat used against it by 10%
+   - Each player in the world after the first raises it by another 50%
 2. Raids
    - At sundown every region rolls its heat as the chance to send a wave at the base
    - Each wave that shows up takes 20% off that region's heat; the region rolls again until a roll fails
@@ -400,7 +411,8 @@ Place blocks you can walk through or see through, swap blocks without tearing th
 5. Complex Blocks (single faces of a block or terrain)
    - Turn on Place Complex Blocks on the Esc menu; the server needs Enable Complex Blocks (on by default)
    - Hold T and press the arrow keys (north, south, east, west), Ctrl (top) or Space (bottom): the faces you can walk in through
-   - Hold G and press the same keys: the faces that are drawn
+   - Hold G and press the same keys: each press steps that face through Solid (gold), Ethereal (teal) and Blank (white)
+   - The two hammer lines show your T and G keys and the six faces in their colors
    - You can always walk back out of a block you are inside
    - Your face choices stay until you leave the world or teleport
    - Controller: hold LB + RB (walk-through) or LB + RB + LT (drawn), then the D-pad, R3 (top) or A (bottom)
@@ -420,7 +432,7 @@ See how water flows around you: arrows for direction and speed, waterfalls, and 
 
 ## Settings
 
-Almost everything is set on the Esc menu. The same values are kept in `CivilSupport.ini` beside the mod file.
+Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, Set Key Binds, Color Settings, Client Settings, Server Settings and Civil Support Bug Report. The menu opens on the tab you used last. The same values are kept in `CivilSupport.ini` beside the mod file.
 
 **[Client]: your own game**
 
@@ -444,6 +456,13 @@ Almost everything is set on the Esc menu. The same values are kept in `CivilSupp
 | Spot Strings Color | one of six colors | Blue |
 | Game Progress Panel | 1 / 0 | 1 |
 | Show Health Bars | Off, 10 m to 100 m in steps of 10 | Off |
+| Saturation | 0 to 200 (%) | 100 |
+| Brightness | 50 to 150 (%) | 100 |
+| Contrast | 50 to 150 (%) | 100 |
+| Warm Tint | 0 to 100 (%) | 0 |
+| Color Filter | Off, Protanopia, Deuteranopia, Tritanopia, Grayscale | Off |
+| Filter Intensity | 0 to 100 (%) | 100 |
+| Map Saturation | 0 to 200 (%) | 100 |
 
 **[Server]: where the world runs** (your game in singleplayer or hosting; the dedicated server's own file otherwise)
 
