@@ -123,6 +123,11 @@ More choices for "Triggered by" on Sparkworks parts.
 - **Player:** players only (no longer catches Survivors).
 - **Survivor:** Survivors only.
 - **Human:** players and Survivors.
+- **Item Key:** the area is on while the players and chests inside it hold enough of an item. Pick an item or a hauling tag and a quantity in the box beside the area's settings. The items are not used up. Single player and hosted worlds only, not dedicated servers.
+
+Also for Sparkworks:
+- **Time of Day:** a new node under Time Nodes in the graph editor. It is on between the two times you set, by the in-game clock.
+- **Trigger Area size:** each side goes up to 32 m instead of 8 m.
 
 ### (Client) Clock and Aim Distance
 - **Clock:** the time of day, under your status icons.
@@ -372,7 +377,9 @@ Run your whole settlement from a Notice Board.
    - It lists the bases of the board's subregion where you hold the Chests check; the Bases button picks which ones count
    - Take items with the game's own inventory clicks: a stack, a split amount, or straight to the action bar
    - Your backpack and action bar show beside it: deposit a stack, a split amount, or every stack the network already holds (R)
-   - Deposits go to the chests your hauling names choose; locked slots are left alone
+   - Drag stacks to move them around your backpack and action bar, take them from the network, or deposit them
+   - Right click an item for its menu
+   - Deposits go to the chests your hauling names choose; locked slots are never deposited, but you can drag their stacks to another slot
    - Search, sort by name or amount, and Refill tops up the stacks you carry
 5. Alerts
    - When a scheduled hour starts something, every player gets one alert line for it
