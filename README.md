@@ -101,7 +101,7 @@ Sit on a bench by day to pass the day, the way beds pass the night. Nothing to s
 ### (Server) Survivor Routines
 Survivors look busy.
 - **At work:** a Survivor whose machine is crafting goes to it, works at it, and walks to a chest and back.
-- **Free time:** with nothing crafting, a Survivor visits its best friends in the base. Friendships grow between Survivors placed near each other.
+- **Free time:** with nothing crafting, a Survivor walks to a well, painting, statue or collectible, or visits another Survivor, more often a friend. Nobody is visited twice before everyone else had a turn. Friendships grow between Survivors placed near each other.
 - **Doors:** Survivors open and walk through doors on their way.
 - **Turn off:** Survivor Routines on the Esc menu's Server Settings. Looks only; hauling is unchanged.
 
@@ -123,11 +123,19 @@ More choices for "Triggered by" on Sparkworks parts.
 - **Player:** players only (no longer catches Survivors).
 - **Survivor:** Survivors only.
 - **Human:** players and Survivors.
-- **Item Key:** the area is on while the players and chests inside it hold enough of an item. Pick an item or a hauling tag and a quantity in the box beside the area's settings. The items are not used up. Single player and hosted worlds only, not dedicated servers.
+- **Item Key:** the area is on while the players and chests inside it hold enough of an item. Set Item (an item or a hauling tag), Quantity, and if you like a Name in the area's own settings; matches show beside the panel as you type. The items are not used up. Works in single player, hosted worlds and on dedicated servers.
 
 Also for Sparkworks:
 - **Time of Day:** a new node under Time Nodes in the graph editor. It is on between the two times you set, by the in-game clock.
 - **Trigger Area size:** each side goes up to 32 m instead of 8 m.
+
+### (Client + Server) Item Naming
+Give a stack of items its own name.
+- **How:** open an item's menu and pick Rename, right above Delete. It also works in the Network window. You need the Build check in that base.
+- **Stacks:** a named stack only joins stacks with the same item and the same name. Sort, Quick Stack and Survivors leave named stacks alone.
+- **Keys:** the Item Key trigger in Sparkworks can ask for an item by its name, so one named item can open one door.
+- **Travel:** your character's names come with you into any world with Civil Support, and survive logging out or a crash.
+- **Without the mod:** servers without Civil Support can't rename, but your game remembers names on the stacks you carry.
 
 ### (Client) Clock and Aim Distance
 - **Clock:** the time of day, under your status icons.
@@ -332,9 +340,9 @@ Every base has its own Access list. The base's founder decides, player by player
    - Abandon Base gives up the founder's seat and keeps everything else; the server's Admins can do this on any base
    - Alt + F5 at a base with no founder claims it
 4. PVP
-   - Tick PVP on a row: inside that base, two players who both have the PVP check can hurt each other and can't heal each other
+   - Tick PVP on a row: inside that base, two players who both have the PVP check can hurt each other and can't heal each other (PvP Healing on the Dungeon page changes that)
    - Players whose PVP comes from the same team can't hurt each other
-   - The base's objects, farm animals, Survivors and pets are never hurt
+   - The base's objects and farm animals are safe unless PvP Destruction is on for that altar; Survivors and pets are never hurt
 5. Hidden Base
    - Tick Hidden Base at the bottom right of the Access page
    - The base's Flame Altars leave the map for everyone who is not on the list, and those players can't respawn there
@@ -354,6 +362,16 @@ Every base has its own Access list. The base's founder decides, player by player
    - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed
    - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
    - Bases that existed before this check keep what the server's old setting gave them
+10. Dungeon page
+   - Turn a build into a dungeon, one altar area at a time: the Dungeon button on the Notice Board lists the base's Flame Altars by their coordinates (needs the Build check)
+   - No Teleporting: nobody can teleport out from inside the area; teleporting in still works, and the founder and Admins always may
+   - Shroud: the area fills with mist and drains Shroud time like the real Shroud, fading in and out when you switch it. Water looks clear of it
+   - Safeguard Furniture: placed furniture in the area can't be destroyed
+   - PvP Healing: players who both have the PVP check can heal each other there
+   - PvP Destruction: players with the PVP check can destroy furniture and farm animals there
+   - No Gem Forge Refill: Gem Forges in the area don't refill Shroud time
+   - Where two areas overlap, a check that is on wins
+   - PvP and Can't Teleport show as debuffs while they apply to you
 
 ### (Client + Server) Work Menu
 
@@ -509,7 +527,9 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | DaytimeRaids | 1: a raid with enough heat keeps sending waves after dawn | 0 |
 | RaidCancelsAtDawn | 1: every raid ends at sunrise, with spoils for what was killed | 1 |
 | RaidDestruction | 1: raids damage terrain, blocks and furniture as the plain game would | 0 |
-| PvpDestruction | 1: players with their PVP check on can destroy furniture and farm animals in that base (Safeguard Furniture still protects furniture) | 0 |
+| SafeguardFurniture | What an altar starts with until its own Safeguard Furniture check is set on the Dungeon page. 1: placed furniture can't be destroyed | 0 |
+| HealPvpEnemies | The same for PvP Healing. 1: players who both have the PVP check can heal each other | 0 |
+| PvpDestruction | The same for PvP Destruction. 1: players with the PVP check can destroy furniture and farm animals (Safeguard Furniture still protects furniture) | 0 |
 | StatusEffects | 1: players get the mod's status effects (Enlightened, Focused, Annoyed, Serene) | 1 |
 | SaveRaids (file only) | 1: a running raid is kept across a server restart | 1 |
 | FellRaiding | 1: each region's Fell groups can raid too | 0 |
