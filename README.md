@@ -157,6 +157,7 @@ Civil Support's messages scroll in up to four rows at the bottom left.
 The mod keeps itself current.
 - **Your game:** checks for a newer release when it starts and every hour, and also takes the server's version when you join a server that runs a newer one. The new version runs the next time you start the game.
 - **A dedicated server:** checks a minute after it starts and then every 10 minutes. The new version runs from the next restart.
+- **With the Kiln mod loader:** the mod does not update itself, because Kiln stops a mod whose files changed. Your game tells you when a newer version is out, and you update it through Kiln.
 - **Turn off:** the Auto Update row on the Esc menu; `AutoUpdate=0` under `[Server]` in `CivilSupport.ini` for a dedicated server.
 
 ### (Client) Bug Report
