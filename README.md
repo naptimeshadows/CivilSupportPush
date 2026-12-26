@@ -71,6 +71,7 @@ Set a waypoint on the map and follow glowing posts along a walking route to it.
 Epic and Legendary armor, rings and offhands gain one gem slot at max level.
 - **How:** socket a gem at the gem forge as you would for a weapon.
 - **Effect:** gems in gear worn in the main slots act on every weapon you use.
+- **Cosmetic slots:** with the server setting Cosmetic Gear Effects on, gear in the five cosmetic slots also gives its gems, stats and perks. It is off by default.
 - **Where it works:** any server, including servers without Civil Support.
 
 ### (Client) Damage Type Reminders
@@ -328,6 +329,9 @@ Every base has its own Access list. The base's founder decides, player by player
    - Set permissions: changing the list
    - The "Everyone else" row covers players who are on no row
    - Notice Boards are open to everyone; anyone can look through the Work Menu, and using it follows the checks
+   - A chest with "Public" in its name is open to everyone, for opening and for crafting, even without the Chests check
+   - A chest with "Private" in its name is for the base's founder and the server's Admins only, even for players with the Chests check
+   - Public and Private don't change which items a chest takes; if a name has both, Private wins
 2. What needs which check
    - Moving a chest with Chest Mover: Chests and Build
    - Work order tiles: Stations
@@ -540,6 +544,7 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | HealPvpEnemies | The same for PvP Healing. 1: players who both have the PVP check can heal each other | 0 |
 | PvpDestruction | The same for PvP Destruction. 1: players with the PVP check can destroy furniture and farm animals (Safeguard Furniture still protects furniture) | 0 |
 | StatusEffects | 1: players get the mod's status effects (Enlightened, Focused, Annoyed, Serene) | 1 |
+| CosmeticGearEffects | 1: gear worn in the five cosmetic slots also gives its gems, stats and perks | 0 |
 | SaveRaids (file only) | 1: a running raid is kept across a server restart | 1 |
 | FellRaiding | 1: each region's Fell groups can raid too | 0 |
 | SurvivorRoutines | 1: Survivors work at crafting machines and visit friends | 1 |
