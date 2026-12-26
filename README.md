@@ -442,9 +442,10 @@ Place blocks you can walk through or see through, swap blocks without tearing th
 **How to use:** open the hammer's building panel with Tab.
 
 1. Block looks (on the panel)
-   - F6: trim on or off
+   - F5: trim on or off
    - Shift + F6: Solid, Ethereal (see-through) or Blank (invisible, so trim can stand on its own)
-   - Shift + F5: Ghost; the block keeps its look but you walk through it
+   - F6: Ghost; the block keeps its look but you walk through it
+   - Shift + F5: Mask (All, Entity or Off); see below
    - Ethereal opacity is set on the Esc menu
 2. Fill and Replace
    - Fill (hold Shift + left click): packs the brush, and blocks it replaces come back to you
@@ -458,12 +459,20 @@ Place blocks you can walk through or see through, swap blocks without tearing th
    - Height can follow the camera or stay where you set it (Esc menu)
 5. Complex Blocks (single faces of a block or terrain)
    - Turn on Place Complex Blocks on the Esc menu; the server needs Enable Complex Blocks (on by default)
-   - Hold T and press the arrow keys (north, south, east, west), Ctrl (top) or Space (bottom): the faces you can walk in through
+   - Hold Y and press the arrow keys (north, south, east, west), Ctrl (top) or Space (bottom): the faces you can walk in through
    - Hold G and press the same keys: each press steps that face through Solid (gold), Ethereal (teal) and Blank (white)
-   - The two hammer lines show your T and G keys and the six faces in their colors
+   - Hold T and press the same keys: each press steps that face through Mask All (gold), Entity (teal) and Off (white)
+   - The hammer lines show your Y, T and G keys and the six faces in their colors
    - You can always walk back out of a block you are inside
    - Your face choices stay until you leave the world or teleport
-   - Controller: hold LB + RB (walk-through) or LB + RB + LT (drawn), then the D-pad, R3 (top) or A (bottom)
+   - Controller: hold LB + RB + RT (walk-through), LB + RB + LT (drawn) or LB + RB (Mask), then the D-pad, R3 (top) or A (bottom)
+6. Mask (hide what is behind a block)
+   - Works on Ethereal and Blank blocks and faces: look through one with Mask on, and what is behind it is not drawn. Solid faces hide nothing extra
+   - All hides placed blocks, trim, objects, creatures, Survivors and players, near and far. Entity hides the same but leaves blocks and trim visible
+   - Terrain, water, plants and the world's own buildings always stay visible
+   - Sun shadows of hidden things disappear too; shadows from lamps and fires stay
+   - Hidden things are still there: they block your way, and enemies can still hurt you
+   - Only players with the mod see the effect
 
 ### (Client) Water Dousing
 
