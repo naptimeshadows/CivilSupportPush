@@ -309,7 +309,8 @@ Farmers and Hunters keep your fields and pens running without you.
 1. Farmers
    - Collect ripe crops and fell fully grown trees you planted, and put the harvest in your chests
    - Replant for you: keep seedlings or saplings in any chest inside the Farmer's range; one is used and the plant stays
-   - With no matching seedling in range, the crop is harvested the normal way and the plant is gone
+   - With no matching seedling in range, ripe crops and grown trees stay in place; the harvest goes on at a later round once a seedling is there
+   - Tick Harvest without Seedlings on the Access page (off by default) to have that base's Farmers take them anyway - the plant is then gone
 2. Hunters
    - Collect what their animals produce
    - Refill feeders and pet bowls from a chest named "Feed"
@@ -367,7 +368,11 @@ Every base has its own Access list. The base's founder decides, player by player
    - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed
    - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
    - Bases that existed before this check keep what the server's old setting gave them
-10. Dungeon page
+10. Harvest without Seedlings
+   - Off by default: the base's Farmers only take a ripe crop or a grown tree when a matching seedling is in range to keep the plant
+   - Ticked: they harvest and fell without one, and the plant is gone
+   - Fruit is picked either way, since the tree stays
+11. Dungeon page
    - Turn a build into a dungeon, one altar area at a time: the Dungeon button on the Notice Board lists the base's Flame Altars by their coordinates (needs the Build check)
    - No Teleporting: nobody can teleport out from inside the area; teleporting in still works, and the founder and Admins always may
    - Shroud: the area fills with mist and drains Shroud time like the real Shroud, fading in and out when you switch it. Water looks clear of it
