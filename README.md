@@ -135,7 +135,7 @@ Give a stack of items its own name.
 - **How:** open an item's menu and pick Rename, right above Delete. It also works in the Network window. You need the Build check in that base.
 - **Stacks:** a named stack only joins stacks with the same item and the same name. Sort, Quick Stack and Survivors leave named stacks alone.
 - **Keys:** the Item Key trigger in Sparkworks can ask for an item by its name, so one named item can open one door.
-- **Travel:** your character's names come with you into any world with Civil Support, and survive logging out or a crash.
+- **Travel:** your character's names come with you into any world with Civil Support, and survive logging out or a crash. The newest name you gave always wins over one an older visit left on a server.
 - **Without the mod:** servers without Civil Support can't rename, but your game remembers names on the stacks you carry.
 
 ### (Client) Clock and Aim Distance
