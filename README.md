@@ -92,6 +92,12 @@ Tune the colors of the whole game, with filters for colorblindness.
 - **Map Saturation:** with the map open, [ and ] (D-pad Left / Right) or a click on the arrows beside the value change the map's own saturation.
 - **Where it works:** any server, including servers without Civil Support.
 
+### (Client) Player Light
+A light around your character that shines in all directions. Only you see it.
+- **How:** Alt + L, or the Player Light row on the Esc menu. Off by default.
+- **Rows:** Player Light Range (5 to 50 m) and Player Light Brightness (100% is as bright as the Miner Helmet).
+- **Where it works:** any server, including servers without Civil Support.
+
 ### (Client) Game Progress Panel
 Hide the game's progress panel.
 - **How:** the Game Progress Panel row on the Esc menu, On or Off.
@@ -528,6 +534,9 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | Spot Strings | Off, 50 m, 100 m, 500 m, 1000 m, 5000 m, Any | 1000 m |
 | Spot Strings Color | one of six colors | Blue |
 | Game Progress Panel | 1 / 0 | 1 |
+| Player Light | 1 / 0 | 0 |
+| Player Light Range | 5 to 50 (m) | 20 |
+| Player Light Brightness | 10 to 300 (%) | 100 |
 | Show Health Bars | Off, 10 m to 100 m in steps of 10 | Off |
 | Saturation | 0 to 200 (%) | 100 |
 | Brightness | 50 to 150 (%) | 100 |
