@@ -158,6 +158,7 @@ Read signs from farther away.
 Civil Support's messages scroll in up to four rows at the bottom left.
 - **Your alerts:** errors and refused actions, shown at once.
 - **World alerts:** explorations, schedules, and "Entering" lines that name the base, region and subregion as you cross a border.
+- **Version alerts:** your game tells you when the server you joined runs no Civil Support, and when your Enshrouded is too old for some features.
 - **Colors:** one for each kind, on the Esc menu.
 
 ### (Client + Server) Auto Update
@@ -591,7 +592,8 @@ All of these sit beside `POWRPROF.dll`.
    - No such file anywhere: the game never ran the mod. Check that the file is named exactly `POWRPROF.dll` (not `POWRPROF (1).dll`), that it sits beside `enshrouded.exe`, and that your antivirus did not remove or block it. On Linux or Steam Deck (Proton), try the Steam launch option `WINEDLLOVERRIDES="powrprof=n,b" %command%`.
    - The file is there: post it (and `CivilSupport.log` if it exists) where you got the mod. Other overlays or injectors can keep the mod's menus from showing; try once with them off.
 - **Something looks wrong:** press Bug Report on the Esc menu and say what you did and what you saw.
-- **A feature does nothing on a server:** check that the server runs Civil Support. Both versions show when you join, and Alt + F9 shows them again.
+- **A feature does nothing on a server:** check that the server runs Civil Support. Both versions show when you join, and Alt + F9 shows them again. "Server runs no Civil Support" appears about 45 seconds after you join a server without it.
+- **"Enshrouded is out of date":** your game is older than the one the mod is made for, so some features are off. Update Enshrouded.
 - **After a game update:** the mod finds its way around the new game by itself in most cases. If a feature stops working, send a Bug Report; Auto Update picks up the fix once it is published.
 - **Hauling goes to the wrong chest:** look the item up on the Esc menu's Item Tags page and compare its groups with your chest names.
 - **A chest name shows no color:** it isn't a hauling name. A word shown white inside a colored name is being ignored.
