@@ -136,6 +136,7 @@ More choices for "Triggered by" on Sparkworks parts.
 Also for Sparkworks:
 - **Time of Day:** a new node under Time Nodes in the graph editor. It is on between the two times you set, by the in-game clock.
 - **Trigger Area size:** each side goes up to 32 m instead of 8 m. The placement preview is only 0.5 m and passes areas already placed, so areas can stand right next to each other.
+- **Type numbers:** click the number of a slider or of a timer in a Sparkworks panel, type a value and press Enter. Esc leaves it as it was. A value outside the allowed range goes to the nearest one. The sliders still work.
 
 ### (Client + Server) Item Naming
 Give a stack of items its own name.
