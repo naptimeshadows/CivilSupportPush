@@ -128,7 +128,7 @@ More choices for "Triggered by" on Sparkworks parts.
 
 Also for Sparkworks:
 - **Time of Day:** a new node under Time Nodes in the graph editor. It is on between the two times you set, by the in-game clock.
-- **Trigger Area size:** each side goes up to 32 m instead of 8 m.
+- **Trigger Area size:** each side goes up to 32 m instead of 8 m. The placement preview is only 0.5 m, so areas can be placed close together.
 
 ### (Client + Server) Item Naming
 Give a stack of items its own name.
@@ -349,30 +349,36 @@ Every base has its own Access list. The base's founder decides, player by player
    - Tick PVP on a row: inside that base, two players who both have the PVP check can hurt each other and can't heal each other (PvP Healing on the Dungeon page changes that)
    - Players whose PVP comes from the same team can't hurt each other
    - The base's objects and farm animals are safe unless PvP Destruction is on for that altar; Survivors and pets are never hurt
-5. Hidden Base
+5. Share Ammo
+   - Tick Share Ammo on a row: those players shoot and cast straight from the base's magic chests, from anywhere in the world. Nothing goes into the backpack
+   - Shared arrows and spells show up in the game's own quick pick with the chests' count; ammo you carry is used first
+   - Consumable arrows and spells only: Eternal ones are not shared
+   - Off by default for everyone. The founder and Admins need their own check too, since it spends the base's supplies
+   - Without the Chests check, a player can only use what lies in "Public" chests; "Private" chests only serve the founder and Admins
+6. Hidden Base
    - Tick Hidden Base at the bottom right of the Access page
    - The base's Flame Altars leave the map for everyone who is not on the list, and those players can't respawn there
    - The game no longer hands a hidden base's altar to a new player who appears nearby: they keep their own spawn
    - Those players also get no "Entering" alert and see no base border with the Construction Hammer out
-6. Teams
+7. Teams
    - A team groups players under a base's name, on the Team page
    - A team decides who may summon the base's Survivors
    - To put a whole team on a base's Access list, pick it in the Access page's Player Lookup: teams are listed first
-7. Zone Chest Relay
+8. Zone Chest Relay
    - Tick Zone Chest Relay on the Access page: that base's Altar Zone Chest works as a Relay chest (off for a new base)
    - Exploration finds and raid spoils then flow on into the base's Relay chests
-8. Battleground
+9. Battleground
    - Set Battleground on the Access page: Off, or a heat level from 30% to 100%
    - Every unlocked region counts at least that much heat against this base (see Exploration Heat and Raids)
-9. Relay Faeries
+10. Relay Faeries
    - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed
    - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
    - Bases that existed before this check keep what the server's old setting gave them
-10. Harvest without Seedlings
+11. Harvest without Seedlings
    - Off by default: the base's Farmers only take a ripe crop or a grown tree when a matching seedling is in range to keep the plant
    - Ticked: they harvest and fell without one, and the plant is gone
    - Fruit is picked either way, since the tree stays
-11. Dungeon page
+12. Dungeon page
    - Turn a build into a dungeon, one altar area at a time: the Dungeon button on the Notice Board lists the base's Flame Altars by their coordinates (needs the Build check)
    - No Teleporting: nobody can teleport out from inside the area; teleporting in still works, and the founder and Admins always may
    - Shroud: the area fills with mist and drains Shroud time like the real Shroud, fading in and out when you switch it. Water looks clear of it
