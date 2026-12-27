@@ -124,11 +124,11 @@ More choices for "Triggered by" on Sparkworks parts.
 - **Player:** players only (no longer catches Survivors).
 - **Survivor:** Survivors only.
 - **Human:** players and Survivors.
-- **Item Key:** the area is on while the players and chests inside it hold enough of an item. Set Item (an item or a hauling tag), Quantity, and if you like a Name in the area's own settings; matches show beside the panel as you type. The items are not used up. Works in single player, hosted worlds and on dedicated servers.
+- **Item Key:** the area is on while the players and chests inside it hold enough of an item. Set Item (an item or a hauling tag), Quantity, and if you like a Name in the area's own settings; matches show beside the panel as you type. One area can ask for up to 6 different items: "+" adds a tab, "-" removes the one shown, and the area is on only when every item is there. The items are not used up. Works in single player, hosted worlds and on dedicated servers.
 
 Also for Sparkworks:
 - **Time of Day:** a new node under Time Nodes in the graph editor. It is on between the two times you set, by the in-game clock.
-- **Trigger Area size:** each side goes up to 32 m instead of 8 m. The placement preview is only 0.5 m, so areas can be placed close together.
+- **Trigger Area size:** each side goes up to 32 m instead of 8 m. The placement preview is only 0.5 m and passes areas already placed, so areas can stand right next to each other.
 
 ### (Client + Server) Item Naming
 Give a stack of items its own name.
