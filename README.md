@@ -96,6 +96,7 @@ Tune the colors of the whole game, with filters for colorblindness.
 A light around your character that shines in all directions. Only you see it.
 - **How:** Alt + L, or the Player Light row on the Esc menu. Off by default.
 - **Rows:** Player Light Range (5 to 50 m) and Player Light Brightness (100% is as bright as the Miner Helmet).
+- **In menus:** the light turns off while a menu is open.
 - **Where it works:** any server, including servers without Civil Support.
 
 ### (Client) Game Progress Panel
@@ -316,7 +317,7 @@ Farmers and Hunters keep your fields and pens running without you.
    - Collect ripe crops and fell fully grown trees you planted, and put the harvest in your chests
    - Replant for you: keep seedlings or saplings in any chest inside the Farmer's range; one is used and the plant stays
    - With no matching seedling in range, ripe crops and grown trees stay in place; the harvest goes on at a later round once a seedling is there
-   - Tick Harvest without Seedlings on the Access page (off by default) to have that base's Farmers take them anyway - the plant is then gone
+   - Tick Seedless Harvest on the Access page (off by default) to have that base's Farmers take them anyway - the plant is then gone
 2. Hunters
    - Collect what their animals produce
    - Refill feeders and pet bowls from a chest named "Feed"
@@ -380,7 +381,7 @@ Every base has its own Access list. The base's founder decides, player by player
    - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed
    - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
    - Bases that existed before this check keep what the server's old setting gave them
-11. Harvest without Seedlings
+11. Seedless Harvest
    - Off by default: the base's Farmers only take a ripe crop or a grown tree when a matching seedling is in range to keep the plant
    - Ticked: they harvest and fell without one, and the plant is gone
    - Fruit is picked either way, since the tree stays
