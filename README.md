@@ -245,6 +245,8 @@ Survivors carry finished goods from their workstations into your chests on their
 
 1. Item Groups filter what goes into a chest, and show as colored labels
    - Tags are common words for kinds of items; item names and rarities work too
+   - A spell's name with N for its level takes every level of it: "Mana Drain N" takes Mana Drain I to VIII
+   - "Eternal" takes eternal spells and arrows
    - Type tags in your own language; tags, rarities, Relay and Courier show to each player in their own language, whatever language they were typed in
    - A word that is no tag is ignored and shows white, so your own words can sit in a name: "Naptime / Trophies" still takes trophies
    - Groups only steer automatic moving; you can still put anything in a chest by hand
@@ -380,7 +382,7 @@ Every base has its own Access list. The base's founder decides, player by player
    - Set Battleground on the Access page: Off, or a heat level from 30% to 100%
    - Every unlocked region counts at least that much heat against this base (see Exploration Heat and Raids)
 10. Relay Faeries
-   - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed
+   - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed, by day, by night and during raids
    - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
    - Bases that existed before this check keep what the server's old setting gave them
 11. Seedless Harvest
@@ -409,12 +411,14 @@ Run your whole settlement from a Notice Board.
    - Profession pages list the Survivors and every machine in range
 2. Machine schedules
    - Pick the hours at which a machine's +1 or +10 is pressed for you
-   - Today's Schedule lists every planned hour on the board's clock
+   - A day calendar beside the board's first page shows every planned hour from 06:00 to 21:00, with a line at the current time
+   - Select an entry in it to turn it red, then select it again to cancel it. An exploration or courier entry stops repeating; a machine loses only that hour
+   - On a controller, press left from the board's first page to reach the calendar
 3. Exploration
    - Send Survivors to named places in regions whose Ancient Spire your world has unlocked
    - They really leave home, and their finds come back to your base's Altar Zone Chest
    - Explorations and courier runs can repeat daily
-   - Status tiles show who is out, where, and for how long
+   - Status tiles show who is out, where, and for how long; the mouse wheel scrolls through them
 4. Network
    - The Network button opens one window with everything in the magic chests of the board's crafting network
    - It lists the bases of the board's subregion where you hold the Chests check; the Bases button picks which ones count
@@ -458,7 +462,43 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
    - Emergency: Alt+F3 ends the attack at once. Every raider is removed, no more waves come, and there are no spoils (single player and hosting: every raid; joined to a server: the base you stand in)
 4. Peaceful bases and chosen battlegrounds
    - Battleground (Access page) gives one base a heat level of its own in every unlocked region
+   - Raid Times (Access page): pick hours of the day at which the base gets an extra raid check, like the one at sundown
    - With Allow Exploration Heat off, only Battleground counts: raids come to the bases you chose, and every other base stays peaceful
+
+### (Client + Server) Defenders
+
+Your Survivors stand up for their home. When a raid hits, they fight beside you in their own style.
+
+**How to use:** open the Defenders page from the Notice Board's first page. Click a Survivor to give them gear.
+
+1. Night Fighters
+   - A check on the base's Access page, on by default: Survivors get up at night to fight raids, and see off stray monsters by day
+   - They still need 8 hours of sleep. When a raid ends they stay where they are for another 15 in-game minutes, then go to bed, so a long night means a late morning, and their schedules and explorations wait until they wake
+   - Off: they sleep through the night and leave the raid to you
+   - Fight Raids on each Survivor's tile keeps that one out of it
+2. Gear
+   - Weapon, offhand, two rings, a potion slot and five armor pieces, taken from your backpack
+   - Each Survivor has a style that suits them and only takes weapons that fit it: sword, axe or mace with a shield, two-handed weapons, a bow, a staff, or daggers with a wand in the other hand
+   - Everyone starts with plain gear. Better gear, and your Flame's level, make them stronger
+   - Worn armor shows on the Survivor, except the helmet. Eight Survivors have a one-piece look and can't show armor
+   - Changing gear needs the Build check
+3. Temperament
+   - The slider at the top right of a Survivor's gear page: Aggressive, Defensive or Supportive
+   - Whatever the setting, they go out to meet the raiders
+   - With no enemy within 64 m they spread out and search. Whoever finds one calls the others, and those free and closest go to help
+   - They take the stairs to an enemy on another floor
+   - Their health bars always show while they fight
+   - Aggressive Survivors attack
+   - Defensive Survivors taunt enemies away from others, weaken them with their hits and keep their distance between attacks
+   - Supportive Survivors run to friends who need healing or a buff, and fight in between. Their hits mark an enemy for 15 seconds: it takes +0.5 damage from every type it is not immune to. They move on from marked enemies to the next one in reach
+   - Supportive Survivors use the item in their potion slot on other Survivors and players next to them
+4. Arrows and spells
+   - They use their own ammo first, then the base's Share Ammo when it is on, never from Private chests. With neither, they still have a plain shot
+   - Staff users with healing spells heal their friends
+5. When one falls
+   - They stay down where they fell. Any healing gets them back on their feet: a spell, or a Supportive Survivor's item
+6. Survivors Fight Players
+   - A check for each altar on the Dungeon page, off by default: Survivors who live there fight players who have the PvP check until the area is empty
 
 ### (Client + Server) Improved Construction Hammer
 
