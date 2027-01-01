@@ -79,6 +79,8 @@ Enemy health bars remember what works.
 - **How:** hit an enemy with a damage type. Once your character has found it out, that kind of enemy shows the type's icon beside its level.
 - **Marks:** green up = weak to it, yellow down = resists it, red = immune. Types that do normal damage show nothing.
 - **Bosses:** the boss health bar shows the same icons in a row under the boss's name.
+- **Survivor Voices:** how often survivors make their voice sounds: Often (also while they spend time together), Normal (as the game does) or Never (Esc menu). Each sound differs a little in pitch.
+- **Defender Health Bars:** survivors set to defend show a green health bar for the whole raid, or only in combat (Esc menu). Survivors not set to defend show none.
 - **Show Health Bars:** this Esc menu row (Off, or 10 m to 100 m) shows the health bar, level and known icons of creatures within that distance before a fight starts. Once combat begins, the game's own rules take over.
 - **Immune:** a hit the enemy is immune to reveals every damage type that kind of enemy is immune to.
 - **Where it works:** any server, including servers without Civil Support.
@@ -111,6 +113,9 @@ Survivors look busy.
 - **At work:** a Survivor whose machine is crafting goes to it, works at it, and walks to a chest and back.
 - **Free time:** with nothing crafting, a Survivor walks to a well, painting, statue or collectible, or visits another Survivor, more often a friend. Nobody is visited twice before everyone else had a turn. Friendships grow between Survivors placed near each other.
 - **Together:** Survivors with free time sit down on benches and chairs, often beside a friend, and meet for meals: lunch at 10:00, dinner at 16:00 and supper at 21:00.
+- **Talk:** friends who stand or sit together talk. What they say shows over their heads when you are near.
+- **Gestures:** Survivors wave, cheer, dance and point while they are together. A Defender at home or a Survivor on an Assault who is not fighting salutes when you come close.
+- **Their own space:** a Sparkworks Trigger Area set to Survivor or Human is where Survivors like to spend their free time, and its table is where they like to eat.
 - **Doors:** Survivors open and walk through doors on their way.
 - **Turn off:** Survivor Routines on the Esc menu's Server Settings. Looks only; hauling is unchanged.
 
@@ -147,6 +152,7 @@ Chests hold more in one slot than your backpack does.
 
 - **Keys:** a chest slot holds 500 gold, silver or bronze keys.
 - **Chests:** a chest slot holds 20 chests of the same kind.
+- **Terrain materials:** 5000 of the same kind (dirt, clay, sand, stone and the like).
 - **Stations, animals and other single items:** 5 of the same kind to a slot. Weapons, armor, tools and gems stay single.
 - **Everything else that stacks:** ten times its normal stack size, for every item that normally stacks to less than 1000.
 - **Before you remove the mod or go back to an older version:** spread big stacks out first. Without this version the game cuts every stack to its normal size and deletes the rest.
@@ -307,6 +313,8 @@ Survivors carry finished goods from their workstations into your chests on their
 9. A red ! over a Survivor's head shows when they start hauling
 **When Survivors haul:** when a machine finishes a recipe, a crop ripens, an animal has new produce, or a Relay chest gets new items, the matching Survivors within 50 m come. Everyone also makes a round at dawn and dusk.
 
+**Who answers a machine:** the Survivor who can reach the best-matching chest, so the same goods keep going to the same place. Between equally good chests, one that already has a stack of the item comes first, then the one nearest the machine. A machine keeps what its recipe still needs.
+
 **Examples of chest names**
 
 | Name | What goes in |
@@ -454,6 +462,16 @@ Run your whole settlement from a Notice Board.
 8. The ??? tile
    - Say what this tile should become, and vote for the ideas of others
    - A second field takes the context of your idea
+9. Relationships
+   - Pick any Survivor to see their friendship with every other Survivor
+   - See who they meet the most, the meal they have eaten the most, their favorite spot, and more, counted from what they really did since 1.0.8.29.1.1
+   - Named cats and dogs are in the list too, and Survivors visit them
+   - Players have friendships with Survivors too. They grow every in-game hour, faster the closer you are to where a Survivor was placed
+   - Online Asks: write what you would like to see your Survivors do, and back the asks of others
+10. Thank-you gifts
+   - Each day, each Survivor has a 20% chance to have something for their friends from a random hour on. The game's quest mark shows over their head
+   - Talk to them and pick "A Small Thank-You". The gift waits until you claim it, and each Survivor holds one at a time for every player
+   - Gifts fit their profession (Farmers: soil and food) and grow with your friendship. Villagers give food and crafting materials, or gifts of every profession with Villagers All Professions on
 
 ### (Server) Exploration Heat and Raids
 
@@ -502,6 +520,7 @@ Your Survivors stand up for their home. When a raid hits, they fight beside you 
    - Weapon, offhand, two rings, a potion slot and five armor pieces, taken from your backpack
    - Each Survivor has a style that suits them and only takes weapons that fit it: sword, axe or mace with a shield, two-handed weapons, a bow, a staff, or daggers with a wand in the other hand
    - Everyone starts with plain gear. Better gear, and your Flame's level, make them stronger
+   - Oswald, Cade and Balthazar carry the weapon you give them outside a fight too, in place of their own hammer, saw or staff
    - Worn armor shows on the Survivor, except the helmet. All Survivors show it, the ones with a one-piece look too
    - Changing gear needs the Build check
 3. Temperament
@@ -510,7 +529,7 @@ Your Survivors stand up for their home. When a raid hits, they fight beside you 
    - With no enemy within 64 m they spread out and search. Whoever finds one calls the others, and those free and closest go to help
    - They take the stairs, ladders and scaffolds to an enemy on another floor, and blink a few meters when they are stuck
    - They pick up health and armor orbs
-   - Their health bars always show while they fight
+   - Their health bars show for the whole raid, or only in combat (Defender Health Bars on the Esc menu)
    - Aggressive Survivors attack
    - Defensive Survivors taunt enemies away from others, weaken them with their hits and keep their distance between attacks
    - Supportive Survivors run to friends who need healing or a buff, and fight in between. Their hits mark an enemy for 15 seconds: it takes +0.5 damage from every type it is not immune to. They move on from marked enemies to the next one in reach
@@ -612,6 +631,8 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | Player Light Range | 5 to 50 (m) | 20 |
 | Player Light Brightness | 10 to 300 (%) | 100 |
 | Survivor Combat Look | 1 / 0 | 1 |
+| Survivor Voices | Often, Normal, Never | Normal |
+| Defender Health Bars | Always in Raids, Only in Combat | Always in Raids |
 | Show Health Bars | Off, 10 m to 100 m in steps of 10 | Off |
 | Saturation | 0 to 200 (%) | 100 |
 | Brightness | 50 to 150 (%) | 100 |
