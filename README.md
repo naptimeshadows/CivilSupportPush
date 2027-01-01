@@ -110,6 +110,7 @@ Sit on a bench by day to pass the day, the way beds pass the night. Nothing to s
 Survivors look busy.
 - **At work:** a Survivor whose machine is crafting goes to it, works at it, and walks to a chest and back.
 - **Free time:** with nothing crafting, a Survivor walks to a well, painting, statue or collectible, or visits another Survivor, more often a friend. Nobody is visited twice before everyone else had a turn. Friendships grow between Survivors placed near each other.
+- **Together:** Survivors with free time sit down on benches and chairs, often beside a friend, and meet for meals: lunch at 10:00, dinner at 16:00 and supper at 21:00.
 - **Doors:** Survivors open and walk through doors on their way.
 - **Turn off:** Survivor Routines on the Esc menu's Server Settings. Looks only; hauling is unchanged.
 
@@ -122,7 +123,9 @@ New buffs that reward how you spend your time. They show with your other buffs a
 - **Focused:** 2 in-game hours Sheltered adds your level to Stamina Regeneration
 - **Annoyed:** 2 in-game hours Enshrouded adds 10% to all damage you deal
 - **Serene:** 2 in-game hours sitting adds your warmth level to Health Regeneration
-- Each one stays at 10 minutes while its cause lasts, then counts down
+- **Camaraderie:** +1 to every base stat for each other player within 30 m of you
+- **Defender:** +1% maximum Health, Mana and Stamina for each Survivor at the base with you. Survivors away on explorations don't count
+- The first four stay at 10 minutes while their cause lasts, then count down. Camaraderie and Defender last only while their cause does
 - Time you pass on a bench or in a bed counts, so resting earns them sooner
 - **Turn off:** CS Status Effects on the Esc menu's Server Settings.
 
@@ -137,6 +140,16 @@ Also for Sparkworks:
 - **Time of Day:** a new node under Time Nodes in the graph editor. It is on between the two times you set, by the in-game clock.
 - **Trigger Area size:** each side goes up to 64 m when you type the number; the sliders keep the game's 0.5 to 8 m. The placement preview is only 0.5 m and passes areas already placed, so areas can stand right next to each other.
 - **Type numbers:** click the number of a slider or of a timer in a Sparkworks panel, type a value and press Enter. Esc leaves it as it was. A value outside the allowed range goes to the nearest one. The sliders still work. Typing needs the mod only on your side; a server without it may refuse a Trigger Area larger than 8 m.
+
+### (Client + Server) Bigger Chest Stacks
+
+Chests hold more in one slot than your backpack does.
+
+- **Keys:** a chest slot holds 500 gold, silver or bronze keys.
+- **Chests:** a chest slot holds 20 chests of the same kind.
+- **Stations, animals and other single items:** 5 of the same kind to a slot. Weapons, armor, tools and gems stay single.
+- **Everything else that stacks:** ten times its normal stack size, for every item that normally stacks to less than 1000.
+- **Before you remove the mod or go back to an older version:** spread big stacks out first. Without this version the game cuts every stack to its normal size and deletes the rest.
 
 ### (Client + Server) Item Naming
 Give a stack of items its own name.
@@ -206,7 +219,7 @@ Build more Flame Altars and Water Dispensers than the game allows, and let every
    - It only gives items: you can take from it, not put into it
    - It can't be picked up or moved; Alt + F5 moves it with the main altar
    - A new base's chest starts with a free Notice Board, a Camp Bed and a Rustic Bench
-   - The Zone Chest can be hidden for each player without impacting how it operates.
+   - Zone Chest Size (Full / Mini / Off) sets how each player sees it, without impacting how it operates
 5. When bases change
    - Two bases joining: the larger keeps its name and chest, and the smaller one's items move over
    - A base splitting: the larger piece keeps the name; the other gets a new main altar and name
@@ -256,6 +269,7 @@ Survivors carry finished goods from their workstations into your chests on their
    - `$` those items are salvaged automatically
    - `^` those items are deleted automatically
    - `#` keeps those items out: "Equipment / #Helmets" takes all equipment except helmets
+   - Only `#` words linked with & take everything that is none of them: "#Legendary & #Level 45" takes every item that is neither legendary nor level 45 or higher, wood and food too. Be careful with `^` in front; "^Gear & #Legendary & #Level 45" deletes gear only
    - A modifier touches its group: "#Helmets", not "# Helmets"
    - A chest named only with # groups takes anything else from workstations, and nothing from Relay chests
    - Marked chests are filled first, nearest first: * then = then $ then ^, then plain chests by best match
@@ -381,6 +395,7 @@ Every base has its own Access list. The base's founder decides, player by player
 9. Battleground
    - Set Battleground on the Access page: Off, or a heat level from 30% to 100%
    - Every unlocked region counts at least that much heat against this base (see Exploration Heat and Raids)
+   - Waves wear it down during a raid; it is back at its full value when the raid ends
 10. Relay Faeries
    - Tick Relay Faeries on the Access page (on for a new base): the base's Relay chests move their items on by themselves, with no villager needed, by day, by night and during raids
    - With it on, the base's villagers unload every machine, and its Relay chests no longer call them
@@ -393,7 +408,7 @@ Every base has its own Access list. The base's founder decides, player by player
    - Turn a build into a dungeon, one altar area at a time: the Dungeon button on the Notice Board lists the base's Flame Altars by their coordinates (needs the Build check)
    - No Teleporting: nobody can teleport out from inside the area; teleporting in still works, and the founder and Admins always may
    - Shroud: the area fills with mist and drains Shroud time like the real Shroud, fading in and out when you switch it. Water looks clear of it
-   - Safeguard Furniture: placed furniture in the area can't be destroyed
+   - Safeguard Furniture: blocks, terrain, and placed furniture in the area take no damage, whoever hits them (the hammer still removes them)
    - PvP Healing: players who both have the PVP check can heal each other there
    - PvP Destruction: players with the PVP check can destroy furniture and farm animals there
    - No Gem Forge Refill: Gem Forges in the area don't refill Shroud time
@@ -411,7 +426,7 @@ Run your whole settlement from a Notice Board.
    - Profession pages list the Survivors and every machine in range
 2. Machine schedules
    - Pick the hours at which a machine's +1 or +10 is pressed for you
-   - A day calendar beside the board's first page shows every planned hour from 06:00 to 21:00, with a line at the current time
+   - A day calendar beside the board's first page shows the whole day from midnight to midnight, with a line at the current time
    - Select an entry in it to turn it red, then select it again to cancel it. An exploration or courier entry stops repeating; a machine loses only that hour
    - On a controller, press left from the board's first page to reach the calendar
 3. Exploration
@@ -431,6 +446,14 @@ Run your whole settlement from a Notice Board.
 5. Alerts
    - When a scheduled hour starts something, every player gets one alert line for it
 6. The Summoning Staff highlights the stations and chests a Survivor serves
+7. Assault
+   - Open the Assault map from the board's first page and pick any place on it, then set the rally point and choose the Survivors who go
+   - They fight the enemies the game keeps there, also while no player is near. When nobody comes, they leave the rally point by themselves after one in-game hour; every player gets an hourly alert for a place that needs rescue
+   - They return home at 23:30. Each Survivor sent adds 5% Heat to the region
+   - The map takes the mouse, the keys and the controller as the game's own map does
+8. The ??? tile
+   - Say what this tile should become, and vote for the ideas of others
+   - A second field takes the context of your idea
 
 ### (Server) Exploration Heat and Raids
 
@@ -469,24 +492,24 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
 
 Your Survivors stand up for their home. When a raid hits, they fight beside you in their own style.
 
-**How to use:** open the Defenders page from the Notice Board's first page. Click a Survivor to give them gear.
+**How to use:** open the Defenders page from the Notice Board's first page. Click a Survivor to give them gear. Ctrl+click an item on a tile to take it back.
 
 1. Night Fighters
-   - A check on the base's Access page, on by default: Survivors get up at night to fight raids, and see off stray monsters by day
+   - Survivors get up at night to fight raids, and see off stray monsters by day
    - They still need 8 hours of sleep. When a raid ends they stay where they are for another 15 in-game minutes, then go to bed, so a long night means a late morning, and their schedules and explorations wait until they wake
-   - Off: they sleep through the night and leave the raid to you
-   - Fight Raids on each Survivor's tile keeps that one out of it
+   - Only Survivors with Combatant checked on their tile fight. Nobody is checked until you check them
 2. Gear
    - Weapon, offhand, two rings, a potion slot and five armor pieces, taken from your backpack
    - Each Survivor has a style that suits them and only takes weapons that fit it: sword, axe or mace with a shield, two-handed weapons, a bow, a staff, or daggers with a wand in the other hand
    - Everyone starts with plain gear. Better gear, and your Flame's level, make them stronger
-   - Worn armor shows on the Survivor, except the helmet. Eight Survivors have a one-piece look and can't show armor
+   - Worn armor shows on the Survivor, except the helmet. All Survivors show it, the ones with a one-piece look too
    - Changing gear needs the Build check
 3. Temperament
-   - The slider at the top right of a Survivor's gear page: Aggressive, Defensive or Supportive
+   - The slider on each Survivor's tile and gear page: Aggressive, Defensive or Supportive
    - Whatever the setting, they go out to meet the raiders
    - With no enemy within 64 m they spread out and search. Whoever finds one calls the others, and those free and closest go to help
-   - They take the stairs to an enemy on another floor
+   - They take the stairs, ladders and scaffolds to an enemy on another floor, and blink a few meters when they are stuck
+   - They pick up health and armor orbs
    - Their health bars always show while they fight
    - Aggressive Survivors attack
    - Defensive Survivors taunt enemies away from others, weaken them with their hits and keep their distance between attacks
@@ -495,6 +518,8 @@ Your Survivors stand up for their home. When a raid hits, they fight beside you 
 4. Arrows and spells
    - They use their own ammo first, then the base's Share Ammo when it is on, never from Private chests. With neither, they still have a plain shot
    - Staff users with healing spells heal their friends
+   - Spells and arrows are the real ones you give them, with their own effects
+   - Every Survivor has moves of their own, and resists or fears some damage types, by who they are
 5. When one falls
    - They stay down where they fell. Any healing gets them back on their feet: a spell, or a Supportive Survivor's item
 6. Survivors Fight Players
@@ -551,6 +576,12 @@ See how water flows around you: arrows for direction and speed, waterfalls, and 
 3. What it shows
    - F10: loose arrows or a plane
    - Shift + F10: still water, to find buried pools
+   - Water sources and drains within 512 m: a ring with chevrons rising from it is a source, sinking into it a drain
+   - \\ (backslash): level changes. Water within 128 m that has risen since you turned it on is marked with floating green orbs, water that has dropped with orange ones. Each orb bobs between the old and the new level. Use it to find slow leaks
+4. Turn a source off or on: point at its ring and press Shift + \\
+   - In a base, only players with Build can do it. It stays off after a restart. Up to 64 per world
+   - Lakes and purely visual water cannot be turned off
+   - On a server, sources, drains and the off switch need Civil Support on the server too
 
 ## Settings
 
@@ -580,6 +611,7 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | Player Light | 1 / 0 | 0 |
 | Player Light Range | 5 to 50 (m) | 20 |
 | Player Light Brightness | 10 to 300 (%) | 100 |
+| Survivor Combat Look | 1 / 0 | 1 |
 | Show Health Bars | Off, 10 m to 100 m in steps of 10 | Off |
 | Saturation | 0 to 200 (%) | 100 |
 | Brightness | 50 to 150 (%) | 100 |
@@ -604,10 +636,10 @@ Almost everything is set on the Esc menu, on the tabs along its top: Item Tags, 
 | DaytimeRaids | 1: a raid with enough heat keeps sending waves after dawn | 0 |
 | RaidCancelsAtDawn | 1: every raid ends at sunrise, with spoils for what was killed | 1 |
 | RaidDestruction | 1: raids damage terrain, blocks and furniture as the plain game would | 0 |
-| SafeguardFurniture | What an altar starts with until its own Safeguard Furniture check is set on the Dungeon page. 1: placed furniture can't be destroyed | 0 |
+| SafeguardFurniture | What an altar starts with until its own Safeguard Furniture check is set on the Dungeon page. 1: blocks, terrain, and placed furniture take no damage | 0 |
 | HealPvpEnemies | The same for PvP Healing. 1: players who both have the PVP check can heal each other | 0 |
-| PvpDestruction | The same for PvP Destruction. 1: players with the PVP check can destroy furniture and farm animals (Safeguard Furniture still protects furniture) | 0 |
-| StatusEffects | 1: players get the mod's status effects (Enlightened, Focused, Annoyed, Serene) | 1 |
+| PvpDestruction | The same for PvP Destruction. 1: players with the PvP check can damage blocks, terrain, furniture, and farm animals (Safeguard Furniture still protects all but animals) | 0 |
+| StatusEffects | 1: players get the mod's status effects (Enlightened, Focused, Annoyed, Serene, Camaraderie, Defender) | 1 |
 | CosmeticGearEffects | 1: gear worn in the five cosmetic slots also gives its gems, stats and perks | 0 |
 | SaveRaids (file only) | 1: a running raid is kept across a server restart | 1 |
 | FellRaiding | 1: each region's Fell groups can raid too | 0 |
