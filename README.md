@@ -492,6 +492,7 @@ Exploring a region stirs it up. Enough heat, and that region's enemies follow yo
    - Later waves sneak in: half of them appear inside the base
 3. During a raid
    - Alerts name the base and the regions attacking it, and the map shows a red figure for each raider
+   - Raid or not, the map also shows a red figure for every hostile enemy inside a base's area while a player is near that base
    - Raiders can't change terrain, blocks or placed furniture, and tamed animals in the base can't be hurt
    - The same protection covers the 64 m around the base while the raid lasts
    - Your own weapon, spell and blast hits don't damage the base either while it is under attack; the hammer still places and removes
